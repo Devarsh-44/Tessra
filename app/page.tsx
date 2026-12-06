@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ViewTransition } from "react";
 import { Hero } from "@/components/story/Hero";
 import { MarginNote } from "@/components/story/MarginNote";
 import { Mark } from "@/components/story/Mark";
@@ -6,6 +7,7 @@ import { Stage } from "@/components/story/Stage";
 import { StoryClient } from "@/components/story/StoryClient";
 import { SketchBoil } from "@/components/story/SketchBoil";
 import { color } from "@/lib/tokens";
+import { PAGE_TRANSITION } from "@/components/story/transitions";
 import "./story.css";
 
 // The Tessra landing page: a 9-beat scroll story. Beside the copy, a pencil drawing of the
@@ -38,17 +40,20 @@ function Label({ n, children }: { n: string; children: React.ReactNode }) {
 
 export default function Home() {
   return (
+    <ViewTransition {...PAGE_TRANSITION}>
     <div className="story">
       <StoryClient />
       <SketchBoil />
 
-      <header className="story-header">
+      <header className="story-header" style={{ viewTransitionName: "site-header" }}>
         <a href="#token" className="lockup" aria-label="Tessra, back to top">
           <Mark className="lockup-mark" />
           <span>Tessra</span>
         </a>
         <nav className="header-nav" aria-label="Site">
-          <Link href="/case-study">Case study</Link>
+          <Link href="/case-study" transitionTypes={["nav-forward"]}>
+            Case study
+          </Link>
           <a href={RCINTEL} className="header-link">
             A concept by RCintel Design Studio
           </a>
@@ -339,7 +344,7 @@ export default function Home() {
               <a className="btn btn--primary" href={RCINTEL}>
                 Talk to RCintel about a product like this <span aria-hidden="true">→</span>
               </a>
-              <Link className="btn" href="/case-study">
+              <Link className="btn" href="/case-study" transitionTypes={["nav-forward"]}>
                 Read the full case study <span aria-hidden="true">→</span>
               </Link>
             </div>
@@ -355,5 +360,6 @@ export default function Home() {
         </div>
       </div>
     </div>
+    </ViewTransition>
   );
 }

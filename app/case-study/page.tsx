@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ViewTransition } from "react";
+import { PAGE_TRANSITION } from "@/components/story/transitions";
 import CaseStudy, { meta } from "@/content/case-study.mdx";
 import { Mark } from "@/components/story/Mark";
 import "../story.css";
@@ -14,9 +16,10 @@ export const metadata: Metadata = {
 // rcintel.vercel.app; this page only gives it the Tessra notebook look.
 export default function Page() {
   return (
+    <ViewTransition {...PAGE_TRANSITION}>
     <div className="cs">
-      <header className="story-header">
-        <Link href="/" className="lockup" aria-label="Tessra, back to the story">
+      <header className="story-header" style={{ viewTransitionName: "site-header" }}>
+        <Link href="/" className="lockup" aria-label="Tessra, back to the story" transitionTypes={["nav-back"]}>
           <Mark className="lockup-mark" />
           <span>Tessra</span>
         </Link>
@@ -36,9 +39,12 @@ export default function Page() {
         <p className="cs-meta">{meta.line}</p>
         <CaseStudy />
         <p className="cs-back">
-          <Link href="/">← Back to the Tessra story</Link>
+          <Link href="/" transitionTypes={["nav-back"]}>
+            ← Back to the Tessra story
+          </Link>
         </p>
       </article>
     </div>
+    </ViewTransition>
   );
 }

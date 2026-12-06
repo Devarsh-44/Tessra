@@ -13,7 +13,7 @@ export function MarginNote({ q, href, children }: { q: string; href: string; chi
       </summary>
       <div className="mnote-body">
         {children}
-        <Link className="mnote-more" href={href}>
+        <Link className="mnote-more" href={href} transitionTypes={["nav-forward"]}>
           Read this part of the case study →
         </Link>
       </div>
