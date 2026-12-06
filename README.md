@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tessra.vercel.app"><b>See the live story →</b></a>
+  <a href="https://tessra-topaz.vercel.app"><b>See the live story →</b></a>
 </p>
 
 ---
@@ -125,7 +125,7 @@ Tessra is done the other way. **One token file**, three colours and one type fam
 
 ## 08 · How the website tells it
 
-The [landing page](https://tessra.vercel.app) is a scroll story with **one pencil-drawn badge** that
+The [landing page](https://tessra-topaz.vercel.app) is a scroll story with **one pencil-drawn badge** that
 travels through it:
 
 - It drops in on its lanyard and becomes the **T** of TESSRA.
