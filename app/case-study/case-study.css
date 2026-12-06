@@ -93,3 +93,23 @@
   font-family: var(--font-note), cursive;
   font-size: 1.15rem;
 }
+
+/* the TL;DR card at the top: the whole case study in 30 seconds */
+.cs-article blockquote {
+  margin: 0 0 var(--space-6);
+  padding: var(--space-5) var(--space-5) var(--space-3);
+  background: var(--color-paper-light);
+  border: 1.5px solid var(--color-board);
+  border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
+}
+.cs-article blockquote > p:first-child {
+  font: 400 1.25rem/1.2 var(--font-note), cursive;
+  color: var(--color-board);
+  margin-bottom: var(--space-3);
+}
+.cs-article blockquote ul {
+  padding-left: 1.1em;
+}
+.cs-article blockquote li {
+  margin-bottom: 8px;
+}

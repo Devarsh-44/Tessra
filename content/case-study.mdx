@@ -1,45 +1,46 @@
 export const meta = {
-  title: "Tessra: designing a recognition token for events",
+  title: "From a screen nobody would pay for to the leads exhibitors already buy",
   subtitle:
-    "How one studio took a hardware idea from “should we build this?” to a working demo, without building the wrong thing.",
+    "Tessra: how research turned an event-badge idea into a consent-first lead system, and how a design review fixed 9 of 10 hardware issues before anything was built.",
   line: "Self-initiated product concept · 2026 · Research, Brand, Device UI, Design system, Website",
 };
 
+> **In 30 seconds**
+>
+> - **Problem:** an exhibitor spends about ₹2–2.6 lakh *(estimate)* on a trade-show stall and leaves with a pile of business cards.
+> - **The turn:** organisers pay ₹10–40 for a badge, but exhibitors already pay ₹4,000–12,000 per show *(estimate)* to capture leads. The product pivoted from a screen to a lead system.
+> - **Result:** a consent-first lead system with an optional colour badge. A design review fixed 9 of 10 hardware issues without changing the look.
+> - **My role:** solo, end to end: research, brand, device UI, design system and this website.
+
 ![The Tessra badge hanging on its lanyard as the T of TESSRA, drawn in pencil, with sketched parts around it.](/case-study/hero.png)
-
-## The token
-
-In ancient Rome, a host and a guest each kept half of a small token, a *tessera hospitalis*. It was said to be broken in two, so that years later the halves would fit and the two would recognise each other.
-
-Tessra asks what that token looks like at a trade show in 2027: a badge you tap to share who you are, and a record of every meeting that only exists when both sides agree.
 
 ## The waste
 
-An exhibitor at an Indian trade show spends roughly **₹2–2.6 lakh** to stand in a 9 m² stall, before travel, staff and print. That is my arithmetic from two published ranges: space at about ₹13,800 per m² (Mordor Intelligence market report, 2022) and stall design and build at ₹8,000–15,000 per m² (fabricator estimates, 2025–26). It is an estimate, and the sources disagree.
+A 9 m² stall at an Indian trade show costs roughly **₹2–2.6 lakh** before travel, staff and print.
 
-What most exhibitors take home is a pile of business cards: names forgotten by Monday, no record of who agreed to be contacted, and no proof for a sponsor of what their money did.
+That's my estimate from two published ranges: space at about ₹13,800 per m² (Mordor Intelligence, 2022) and build at ₹8,000–15,000 per m² (fabricator estimates, 2025–26).
+
+What exhibitors take home is a pile of cards. Names are forgotten by Monday. Nobody recorded who agreed to be contacted. Sponsors can't see what their money did.
 
 ![A messy pile of sketched business cards with the note “Monday: who were they?”](/case-study/board-waste.png)
 
 ## Research before pixels
 
-The project started as an engineer's concept sketch of a reusable, programmable colour badge (*concept sketch v0, AI-assisted*). The obvious next step was to design the badge. I did the research first.
-
-![Concept sketch v0, AI-assisted: front, rear and side views, an exploded assembly, a PCB layout, the lanyard, the first prototype function and a parts list.](/case-study/sketch-v0.jpg)
-
-What people already pay, from public listings and reports (December 2026):
+The project began as a concept sketch of a programmable colour badge. Before designing it, I checked what people already pay (public listings, December 2026):
 
 | What | Price | Source |
 |---|---|---|
-| Printed PVC event badge with lanyard | ₹10–40 each | IndiaMART listings, Dec 2026 |
-| Lead retrieval at one Indian show | ₹2,500 per device | HGH India exhibitor manual |
-| Lead capture, mid-size Indian shows | ₹4,000–12,000 per exhibitor per show *(estimate)* | TradeFairTimes, 19 May 2026 |
+| Printed PVC event badge | ₹10–40 each | IndiaMART listings, Dec 2026 |
+| Lead retrieval, one Indian show | ₹2,500 per device | HGH India exhibitor manual |
+| Lead capture, mid-size shows | ₹4,000–12,000 per show *(estimate)* | TradeFairTimes, 19 May 2026 |
 
-That changed the product. Organisers spend tens of rupees on a badge. The budget that already moves is **exhibitor lead capture**, and the proof a sponsor gets afterwards. So Tessra became a lead and consent system first, one that works with ordinary printed badges, with the colour badge as an optional premium for speakers and booth staff.
+Organisers spend tens of rupees on a badge. The budget that already moves is **exhibitor lead capture**, and the proof a sponsor gets afterwards.
+
+So Tessra became a lead and consent system first. It works with ordinary printed badges; the colour badge is an optional premium.
 
 ![A small badge labelled ₹10–40 next to a large clipboard of leads, each with a consent stamp.](/case-study/board-turn.png)
 
-This is the most valuable thing a studio can do before design starts. In one well-known study of 101 failed startups, 42% named "no market need" as a reason they failed, the top reason (CB Insights). Sometimes the best deliverable is what not to build.
+In one well-known study of failed startups, 42% named "no market need", the top reason (CB Insights). Research first is cheaper than building first.
 
 ## Freeze the outside, fix the inside
 
@@ -47,86 +48,75 @@ I froze the look of the sketch and reviewed it like an engineer, in blue pencil,
 
 ![The design review on concept sketch v0: ten issues circled in blue pencil and a numbered list being ticked off.](/case-study/board-review.png)
 
-The review found ten issues:
+| Issue in the sketch | Fix in Rev A |
+|---|---|
+| NFC tag between board and battery: it gets detuned | On the back cover, behind a ferrite sheet |
+| NFC coil drawn on the PCB | A separate sticker tag |
+| 500 mAh battery: short of a show day | ≈ 1,000 mAh *(estimate)* |
+| Metal-look case blocks radio | Plastic, same dark finish |
+| Clear, glossy front: glare kills QR scans | Matte window |
+| QR beside the photo: ~15 mm, too small | Its own full screen |
+| Gradient screens band on a 16-bit panel | Flat colour |
+| Buttons on the side, pressed by the chest | Front only |
+| USB-C without CC resistors won't charge | 5.1 kΩ added |
+| Single lug: the badge spins | **Open: Rev B** |
 
-1. The NFC tag sat between the circuit board and the battery, where copper and battery foil detune it.
-2. The NFC coil was drawn on the PCB.
-3. A 500 mAh battery is likely less than a show day.
-4. A metal-look case blocks NFC and Bluetooth.
-5. A clear, glossy front makes glare that kills QR scans.
-6. The QR code beside the photo would be about 15 mm wide, too small to scan.
-7. Gradient waves on the screens band on a 16-bit (RGB565) panel.
-8. A single lug and carabiner let the badge spin and flip.
-9. Buttons were suggested on the side, where they get pressed against the chest.
-10. USB-C charging without CC resistors will not charge from a C-to-C cable.
-
-**Nine were fixed inside, without changing how the badge looks.** The tag moved to the inside of the back cover with a ferrite sheet behind it, so phones tap the back. The battery became about 1,000 mAh *(estimate)*. The case became plastic with the same dark finish, with a matte window. The QR got its own full screen, the screens went flat, the buttons stayed on the front, and the charger got its 5.1 kΩ resistors.
-
-One stays open. A two-point lanyard mount would stop the spin, but it changes the outside, so it is a candidate for Rev B.
-
-![Fixed 9 of 10, one left open for Rev B, and the badge redrawn as Rev A over the faded sketch.](/case-study/board-reva.png)
+**Nine of ten were fixed inside, without changing how the badge looks.** The lug stays: a two-point mount would change the outside.
 
 ![Exploded view of Rev A in pencil: front bezel, TFT display, blue main PCB, battery, ferrite sheet, NFC tag and back cover, front to back.](/case-study/board-inside.png)
 
-Why it matters to a client: an error fixed at integration and test costs about 21–78 times more than one caught at the requirements stage (NASA/INCOSE, 2004). For a device, "fixing it later" can mean a new PCB or new tooling.
+Why it matters: an error fixed at integration and test costs about 21–78× more than one caught at requirements (NASA/INCOSE, 2004). For a device, that can mean a new PCB.
 
 ## Designing for 240 × 320 and three buttons
 
-The badge screen is 240 × 320 pixels, read from one to two metres, with three physical buttons and bad light. That is the same design problem as a race-car steering-wheel display: one glance, one job per screen.
+A 240 × 320 screen, read from two metres, with three buttons and bad light. It's the same problem as a race-car steering-wheel display: one glance, one job per screen.
 
-- **Type from physics.** At this panel, 1 px is about 0.15 mm. Names are sized to be read at two metres, and a name test with long names makes sure a name is never cut off.
-- **Colour the panel can show.** The panel is 16-bit (RGB565), so gradients are out and every colour is snapped to what the screen can display. Text contrast is 7 : 1 or more for glare.
-- **The QR code gets its own screen,** black on white, checked pixel for pixel against the encoder.
-- **The screens are code, not pictures.** One renderer draws them, written the way firmware draws, so the simulator and the device can share it. The default theme is a terminal: the badge is a small programmable computer, so it looks like one.
+- **Type from physics.** 1 px is about 0.15 mm, so names are sized for two metres and never cut off.
+- **Colour the panel can show.** 16-bit colour means no gradients, and text contrast of 7 : 1 or more.
+- **Screens are code, not pictures.** One renderer draws them, the way firmware would.
 
 ![Two badge screens at real pixel size, a name screen and a full-screen QR code, read by an eye two metres away.](/case-study/board-screen.png)
 
-## The brand: five logo rounds
+## What I dropped, and why
 
-The mark took five rounds, and the rejected ones are part of the story:
+**1. The screen-first product.** The idea everyone pictures is the colour badge. The research showed organisers won't pay for it, and it needs charging every night. I kept it as an option and built the product around leads instead.
 
-1. A token split by a zig-zag break. It read as a heartbeat line.
-2. My own pen sketch: a T whose top is the badge.
-3. An ID-card T. It read as a desktop monitor.
-4. A T found inside an ID-card layout.
-5. Back to the split token, with a precise T: the **T-slot badge**. A T-slot joint only fits its own partner. Host half, guest half.
+![Concept sketch v0, AI-assisted: the original screen-first badge idea, with front, rear and exploded views.](/case-study/sketch-v0.jpg)
 
-The palette comes from the three layers of the product in the sketch: **Drawing Paper** (the page), **Case Black** (the enclosure) and **Board Blue** (the circuit board, the inside, nothing hidden).
+**2. Four logo rounds.** A zig-zag split token read as a heartbeat line at 16 px. A T made from an ID card read as a desktop monitor. A T found inside an ID-card layout got closer. The fifth round went back to the split token with a precise **T-slot joint**, halves that only fit each other: host half, guest half. That one stayed.
+
+**3. A 3D website.** The first version of this site had a rendered 3D badge. It looked like every product launch and hid the thinking. I replaced it with pencil drawings that draw themselves as you scroll, which also cut the page weight.
 
 ## One system, three surfaces
 
-A hardware launch usually means four vendors: a branding agency, a UI freelancer, a web developer and a dashboard developer. Four briefs, four styles, and the founder becomes the integrator.
+A hardware launch usually means four vendors and four styles, with the founder as the integrator.
 
-Tessra runs on one token file: three colours, one type family and a spacing scale, shared by the badge screens, the dashboard and the website.
-
-![One token file with three colour swatches feeding a badge, a dashboard and a website.](/case-study/board-system.png)
+Tessra runs on one token file: three colours, one type family, one spacing scale. The badge screens, the dashboard and the website all read from it.
 
 ## Consent as a design element
 
-A Tessra lead only exists if the attendee agreed to share. Every lead carries a consent stamp: what was shared, with whom and when. Under India's DPDP Act 2023 the organiser decides how event data is used, and Tessra only processes it on their behalf. That makes consent a piece of interface, not a paragraph in a policy.
+A Tessra lead only exists if the attendee agreed to share. Every lead carries a consent stamp: what was shared, with whom, when.
 
-![The back of the badge with a TAP HERE mark; a phone taps it and shows a profile with a green consent stamp. Below: Tap, Profile opens, Lead plus consent, Sponsor report.](/case-study/board-bond.png)
+Under India's DPDP Act 2023 the organiser controls the data; Tessra only processes it. Consent becomes a piece of interface, not a paragraph in a policy.
 
-The exhibitor dashboard and the organiser's post-show report are the next pieces of this concept. They will use fictional sample data, labelled as such.
+![The back of the badge with a TAP HERE mark; a phone taps it and shows a profile with a green consent stamp.](/case-study/board-bond.png)
 
 ## What I would test next
 
-A concept earns the right to be built. Before any custom hardware, I would test:
-
-- whether exhibitors will pay for lead capture on ordinary printed badges, at a price near the market range above *(hypothesis)*;
-- measured battery life and NFC read rate across a range of phones;
-- only then, a custom PCB and the compliance work: WPC ETA for the radio and certified cells for the battery.
+- Will exhibitors pay for lead capture on ordinary printed badges? *(hypothesis)*
+- Battery life and NFC read rate, measured across real phones.
+- Only then: a custom PCB, and radio and battery compliance.
 
 ## Why this matters for your product
 
-Most hardware products do not fail on engineering. They fail because they solve the wrong problem, or because the design and the hardware were made by people who never talked. In Tessra I did both halves:
+Most hardware products don't fail on engineering. They fail by solving the wrong problem, or because design and hardware never talked. Tessra covers both:
 
-- **Building the wrong thing:** research first; it changed what the product was.
-- **Design the hardware can't build:** screens at real pixel size and colour depth, and an engineering review before a single board is made.
-- **Four vendors, one product that doesn't match:** one studio, one system, from the logo to the last screen.
+- **Building the wrong thing:** research changed what the product was.
+- **Design the hardware can't build:** real pixel size, real colour depth, a review before any board.
+- **Four vendors, no match:** one studio, one system.
 
 **Building something with a small screen, data or physical controls? [Talk to RCintel](https://rcintel.vercel.app).**
 
 ---
 
-*Tessra is a self-initiated product concept by RCintel Design Studio. It is not a commercial product. Market figures are from public sources as of December 2026, and estimates are labelled. People and companies in the drawings are fictional sample data.*
+*Tessra is a self-initiated product concept by RCintel Design Studio. It is not a commercial product. Market figures are from public sources as of December 2026; estimates are labelled. People and companies in the drawings are fictional.*
