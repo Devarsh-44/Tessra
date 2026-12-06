@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessra Case Study Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  co-founder strategy memo: the answer first, then the three problems with their cost and proof
+   IDEA   a sheet from the drawing set (DWG CS-01): numbered boxed panels on drawing paper
+   PICTURE the money picture: an exhibitor's stall spend vs lead capture, drawn to scale
+   COLOUR Drawing Paper, Case Black, Board Blue accent
+   TYPE   IBM Plex Sans + Plex Mono labels + Kalam notes
+   LAYOUT answer + money bars on top; three problem columns; client; 9-beat storyboard; pitch */
+:root{color-scheme:light;--paper:#F4E8D8;--paper2:#FBF5EC;--ink:#24221F;--pencil:#6B655E;--rule:#D8CBB8;--board:#29506B;--deep:#163A57;--tint:#B9D3EA}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:0 0 10px;font-weight:600}
+h3{font-size:18px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+.note{font-size:14px;color:var(--pencil)}
+.hand{font-family:Kalam,cursive;color:var(--board)}
+.mono{font-family:"IBM Plex Mono",monospace}
+.sheet{border:2px solid var(--ink);margin:24px 0}
+.tag{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);padding:10px 16px;font:500 14px "IBM Plex Mono",monospace}
+.tag b{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--ink);border-radius:50%;font-weight:500}
+.body{padding:clamp(16px,3vw,32px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.line{font-size:clamp(20px,2.4vw,26px);line-height:1.3;border-left:4px solid var(--board);padding-left:16px;margin:16px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1.5px solid var(--ink)}
+.two>div{padding:16px}
+.two>div+div{border-left:1.5px solid var(--ink);background:var(--deep);color:var(--paper)}
+.two .k{font:500 12px "IBM Plex Mono",monospace;color:var(--pencil);margin-bottom:6px}
+.two>div+div .k{color:var(--tint)}
+.money h3{margin-top:6px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;margin:10px 0}
+.bar span{font-size:14px}
+.track{height:34px;background:var(--paper2);border:1px solid var(--rule);position:relative}
+.fill{height:100%;display:flex;align-items:center;padding:0 10px;box-sizing:border-box;font:500 13px "IBM Plex Mono",monospace;white-space:nowrap}
+.f1{background:var(--ink);color:var(--paper)}.f2{background:var(--board);color:var(--paper);overflow:visible;padding:0;min-width:6px}
+.f2 em{font-style:normal;position:absolute;left:calc(max(3.5%,6px) + 10px);top:50%;transform:translateY(-50%);color:var(--ink)}
+.probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.prob{border:1.5px solid var(--ink);background:var(--paper2);display:flex;flex-direction:column}
+.prob .num{font-size:clamp(40px,5vw,56px);font-weight:600;line-height:1;letter-spacing:-.02em;padding:18px 16px 4px;color:var(--board)}
+.prob .src{font:12px "IBM Plex Mono",monospace;color:var(--pencil);padding:0 16px 12px;border-bottom:1px solid var(--rule)}
+.prob .in{padding:14px 16px;flex:1}
+.prob .say{background:var(--ink);color:var(--paper);padding:14px 16px;font-size:15px}
+.prob ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.prob li{margin-bottom:4px}
+.beats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1.5px solid var(--ink)}
+.beat{padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);min-height:128px}
+.beat:nth-child(3n){border-right:0}.beat:nth-child(n+7){border-bottom:0}
+.beat .n{display:inline-grid;place-items:center;width:24px;height:24px;border:1.5px solid var(--ink);border-radius:50%;font:500 12px "IBM Plex Mono",monospace;margin-right:6px}
+.beat.studio{background:var(--deep);color:var(--paper)}.beat.studio .n{border-color:var(--paper)}
+.beat .m{font-size:14px;color:var(--pencil);margin-top:6px}.beat.studio .m{color:var(--tint)}
+.beat.sig{outline:3px solid var(--board);outline-offset:-3px}
+table{border-collapse:collapse;width:100%}
+th,td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{border-bottom:1.5px solid var(--ink);font-weight:600}
+.quote{background:var(--ink);color:var(--paper);padding:clamp(20px,4vw,40px);font-size:clamp(18px,2vw,22px);line-height:1.5}
+.quote p{max-width:62ch;margin:0}
+.never{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.never span{border:1.5px solid #A3362A;color:#A3362A;padding:4px 10px;font-size:14px;text-decoration:line-through}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border:1.5px solid var(--ink);padding:10px 14px;font:13px "IBM Plex Mono",monospace;margin:24px 0 40px}
+@media(max-width:860px){.hero,.probs{grid-template-columns:1fr}.beats{grid-template-columns:1fr 1fr}.beat:nth-child(3n){border-right:1px solid var(--rule)}.beat:nth-child(2n){border-right:0}}
+@media(max-width:560px){.two,.beats{grid-template-columns:1fr}.two>div+div{border-left:0;border-top:1.5px solid var(--ink)}.beat{border-right:0}.bar{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="sheet">
+  <div class="tag"><b>①</b> TESSRA · CASE-STUDY PITCH · DWG CS-01</div>
+  <div class="body hero">
+    <div>
+      <h1>The case study sells one thing: you won't build the wrong product</h1>
+      <p>Tessra is the product story. The story a client pays for is RCintel's: one studio that takes a hardware idea from "should we build this?" to a demo that sells, without the costly mistakes in between.</p>
+      <div class="line">"I design products that live on small screens and in the real world, and I make sure they're worth building first."</div>
+      <p class="note">Hero version: <b>Design that survives the hardware and sells the product.</b></p>
+    </div>
+    <div class="money">
+      <div class="two">
+        <div><div class="k">THE PRODUCT STORY · TESSRA</div><h3>An exhibitor's problem</h3><p style="margin:0">≈ ₹2–2.6 lakh on a stall, and home with a pile of cards and no proof of what it returned.</p></div>
+        <div><div class="k">THE STUDIO STORY · RCINTEL</div><h3>A founder's problem</h3><p style="margin:0">Months and lakhs spent building, branding and demoing a device, then finding it was wrong.</p></div>
+      </div>
+      <h3 style="margin-top:22px">The money picture, to scale</h3>
+      <div class="bar"><span>Stall, 9 m²</span><div class="track"><div class="fill f1" style="width:100%">≈ ₹2.3 lakh (estimate)</div></div></div>
+      <div class="bar"><span>Lead capture</span><div class="track"><div class="fill f2" style="width:3.5%"><em class="mono">₹4,000–12,000 per show</em></div></div></div>
+      <p class="note">Lead capture is a few percent of what an exhibitor already spends, and it's the part that turns a visit into follow-up. Space ≈ ₹13,800/m² (Mordor Intelligence, 2022) + build ≈ ₹8,000–15,000/m² (fabricator estimates, 2025–26). Before travel and staff.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>②</b> THE THREE EXPENSIVE PROBLEMS A CLIENT HIRES YOU FOR</div>
+  <div class="body">
+    <div class="probs">
+      <div class="prob">
+        <div class="num">42%</div>
+        <div class="src">of 101 failed startups cited "no market need" · CB Insights</div>
+        <div class="in"><h3>1 · Building the wrong thing</h3>
+          <p style="font-size:15px">Tessra's proof: the research changed the product.</p>
+          <ul><li>Organisers pay ₹10–40 for a badge.</li><li>Exhibitors already pay ₹4,000–12,000 per show for leads.</li><li>So the screen became optional; leads and consent became the product.</li></ul>
+        </div>
+        <div class="say">"Sometimes the most valuable thing I deliver is what not to build."</div>
+      </div>
+      <div class="prob">
+        <div class="num">21–78×</div>
+        <div class="src">cost of fixing an error at integration and test vs requirements · NASA/INCOSE, 2004</div>
+        <div class="in"><h3>2 · Design the hardware can't build</h3>
+          <p style="font-size:15px">Tessra's proof: the design was made for the real device.</p>
+          <ul><li>Screens at the panel's real 240 × 320 px and 16-bit colour.</li><li>QR checked pixel-for-pixel: 0 mismatches.</li><li>Screens are code, not pictures.</li><li>9 of 10 issues fixed inside, the look unchanged.</li></ul>
+        </div>
+        <div class="say">"What I design is what your engineers can ship."</div>
+      </div>
+      <div class="prob">
+        <div class="num">4 → 1</div>
+        <div class="src">vendors: brand, UI, web, dashboard · from experience, not a statistic</div>
+        <div class="in"><h3>3 · A product that doesn't match itself</h3>
+          <p style="font-size:15px">Tessra's proof: one system from logo to last screen.</p>
+          <ul><li>One token set drives badge, dashboard and site.</li><li>Five logo rounds, every decision logged.</li><li>The founder never has to be the integrator.</li></ul>
+        </div>
+        <div class="say">"One studio, one system, from the logo to the last screen."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>③</b> WHO THIS CASE STUDY SHOULD BRING IN</div>
+  <div class="body">
+    <table>
+      <tr><th style="width:24%">Client</th><td>Indian hardware, IoT, EV and industrial product teams with a <b>small screen, physical controls or data</b>, heading for an investor demo, a trade show or a first production run.</td></tr>
+      <tr><th>Why them</th><td>It's RCintel's motorsport and HMI focus in commercial form. A steering-wheel display, an EV charger screen, a machine panel and an event badge are the same problem: read at a glance, physical buttons, bad light, one job per screen.</td></tr>
+      <tr><th>Not for</th><td>"Just a logo" or "just a website". The case study makes the full journey the obvious offer.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>④</b> THE STORY IN NINE BEATS · CASE STUDY AND 3D WEBSITE</div>
+  <div class="body">
+    <p>The written case study and the scroll website follow the same beats. Seven tell Tessra's story; the last two turn it into the pitch.</p>
+    <div class="beats">
+      <div class="beat"><span class="n">1</span><b>The token</b><div class="m">The T-slot mark splits into host and guest halves.</div></div>
+      <div class="beat"><span class="n">2</span><b>The waste</b><div class="m">₹2–2.6 lakh stall, a pile of cards. Cards scatter.</div></div>
+      <div class="beat"><span class="n">3</span><b>The sketch</b><div class="m">Concept sketch v0, captioned honestly.</div></div>
+      <div class="beat"><span class="n">4</span><b>The turn</b><div class="m">₹10–40 badge vs ₹4,000–12,000 leads, drawn to scale.</div></div>
+      <div class="beat sig"><span class="n">5</span><b>Fix the inside</b><div class="m">The 3D badge explodes into 7 layers on scroll. The signature moment.</div></div>
+      <div class="beat"><span class="n">6</span><b>The screen</b><div class="m">Live terminal screens on the 3D badge, from the real renderer.</div></div>
+      <div class="beat"><span class="n">7</span><b>The bond</b><div class="m">Tap → profile → lead with a consent stamp → report.</div></div>
+      <div class="beat studio"><span class="n">8</span><b>The system</b><div class="m">One token set flows into badge, dashboard and site.</div></div>
+      <div class="beat studio"><span class="n">9</span><b>The ask</b><div class="m">"Building something with a small screen? Talk to RCintel."</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>⑤</b> WHEN A CLIENT ASKS "WHY HIRE YOU?"</div>
+  <div class="quote"><p>"Most hardware products don't fail on engineering. They fail because they solve the wrong problem, or because the design and the hardware were made by people who never talked. In Tessra I did both halves: the research that changed what the product was, and the design down to the pixel the screen can actually show. I'd do the same for your product."</p></div>
+  <div class="body">
+    <h3>What we never claim</h3>
+    <div class="never"><span>client names or logos</span><span>users or revenue</span><span>"trusted by"</span><span>conversion uplift</span><span>"80% of leads are never followed up"</span></div>
+    <p class="note" style="margin-top:10px">The 80% figure is everywhere, but CEIR, the research body it's credited to, says it isn't theirs. The proof is the artefacts and decisions, never invented numbers.</p>
+  </div>
+</section>
+
+<div class="foot"><span>TESSRA · DWG CS-01 · CASE-STUDY PITCH · REV A · 6 DEC 2026</span><span>Figures and sources: docs/research-findings.md §2, §8. Tessra is a self-initiated product concept by RCintel Design Studio.</span></div>
+</div>
+</body>
+</html>

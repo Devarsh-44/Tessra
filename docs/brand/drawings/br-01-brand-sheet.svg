@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<title>Tessra — brand sheet, DWG BR-01, Rev B</title><style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Kalam:wght@400&amp;display=swap');
+text{font-family:'IBM Plex Sans',system-ui,sans-serif;fill:#24221F}
+.m{font-family:'IBM Plex Mono',ui-monospace,monospace}
+.k{font-family:Kalam,cursive;fill:#29506B}
+.lbl{font-family:'IBM Plex Mono',monospace;font-size:12px}
+.sub{fill:#6B655E}
+.thin{stroke:#24221F;stroke-width:1;fill:none}
+.thick{stroke:#24221F;stroke-width:2;fill:none}
+.hid{stroke:#24221F;stroke-width:1;fill:none;stroke-dasharray:6 4}
+.ctr{stroke:#6B655E;stroke-width:1;fill:none;stroke-dasharray:14 4 2 4}
+.dim{stroke:#29506B;stroke-width:1;fill:none}
+</style>
+<defs><symbol id="markI" viewBox="0 0 64 64"><mask id="markI-m"><rect width="64" height="64" fill="#fff"/><path d="M10 44H28.5V30H20.5V23H43.5V30H35.5V44H54" fill="none" stroke="#000" stroke-width="3"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask><rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#markI-m)"/></symbol><symbol id="markP" viewBox="0 0 64 64"><mask id="markP-m"><rect width="64" height="64" fill="#fff"/><path d="M10 44H28.5V30H20.5V23H43.5V30H35.5V44H54" fill="none" stroke="#000" stroke-width="3"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask><rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#markP-m)"/></symbol><symbol id="markB" viewBox="0 0 64 64"><mask id="markB-m"><rect width="64" height="64" fill="#fff"/><path d="M10 44H28.5V30H20.5V23H43.5V30H35.5V44H54" fill="none" stroke="#000" stroke-width="3"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask><rect x="15" y="4" width="34" height="56" rx="6" fill="#29506B" mask="url(#markB-m)"/></symbol></defs>
+<rect width="1600" height="1000" fill="#F4E8D8"/>
+<rect x="20" y="20" width="1560" height="960" class="thick"/>
+<text x="44" y="64" font-size="28" font-weight="600">Tessra</text>
+<text x="150" y="64" font-size="18" class="sub">brand sheet</text>
+<text x="1556" y="62" text-anchor="end" font-size="20" font-weight="600">Every handshake counts.</text>
+
+<g><rect x="40" y="90" width="480" height="520" class="thick"/>
+<line x1="40" y1="124" x2="520" y2="124" class="thin"/>
+<circle cx="60" cy="107" r="10" class="thin" stroke-width="1.5"/><text x="60" y="111.5" text-anchor="middle" class="m" font-size="12" font-weight="500">1</text>
+<text x="78" y="112" class="m" font-size="13" font-weight="500">THE MARK · T-SLOT BADGE</text></g>
+<line x1="130" y1="140" x2="130" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="140" x2="450" y2="140" stroke="#D8CBB8" stroke-width="0.8"/><line x1="150" y1="140" x2="150" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="160" x2="450" y2="160" stroke="#D8CBB8" stroke-width="0.8"/><line x1="170" y1="140" x2="170" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="180" x2="450" y2="180" stroke="#D8CBB8" stroke-width="0.8"/><line x1="190" y1="140" x2="190" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="200" x2="450" y2="200" stroke="#D8CBB8" stroke-width="0.8"/><line x1="210" y1="140" x2="210" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="220" x2="450" y2="220" stroke="#D8CBB8" stroke-width="0.8"/><line x1="230" y1="140" x2="230" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="240" x2="450" y2="240" stroke="#D8CBB8" stroke-width="0.8"/><line x1="250" y1="140" x2="250" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="260" x2="450" y2="260" stroke="#D8CBB8" stroke-width="0.8"/><line x1="270" y1="140" x2="270" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="280" x2="450" y2="280" stroke="#D8CBB8" stroke-width="0.8"/><line x1="290" y1="140" x2="290" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="300" x2="450" y2="300" stroke="#D8CBB8" stroke-width="0.8"/><line x1="310" y1="140" x2="310" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="320" x2="450" y2="320" stroke="#D8CBB8" stroke-width="0.8"/><line x1="330" y1="140" x2="330" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="340" x2="450" y2="340" stroke="#D8CBB8" stroke-width="0.8"/><line x1="350" y1="140" x2="350" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="360" x2="450" y2="360" stroke="#D8CBB8" stroke-width="0.8"/><line x1="370" y1="140" x2="370" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="380" x2="450" y2="380" stroke="#D8CBB8" stroke-width="0.8"/><line x1="390" y1="140" x2="390" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="400" x2="450" y2="400" stroke="#D8CBB8" stroke-width="0.8"/><line x1="410" y1="140" x2="410" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="420" x2="450" y2="420" stroke="#D8CBB8" stroke-width="0.8"/><line x1="430" y1="140" x2="430" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="440" x2="450" y2="440" stroke="#D8CBB8" stroke-width="0.8"/><line x1="450" y1="140" x2="450" y2="460" stroke="#D8CBB8" stroke-width="0.8"/><line x1="130" y1="460" x2="450" y2="460" stroke="#D8CBB8" stroke-width="0.8"/>
+<line x1="290" y1="130" x2="290" y2="470" class="ctr"/>
+<svg x="130" y="140" width="320" height="320" viewBox="0 0 64 64"><use href="#markI"/></svg>
+<path d="M180 360H272.5V290H232.5V255H347.5V290H307.5V360H400" fill="none" stroke="#29506B" stroke-width="1.5"/>
+<g><line x1="205" y1="485" x2="375" y2="485" class="dim"/>
+<path d="M205 485l8-3.5v7zM375 485l-8-3.5v7z" fill="#29506B"/>
+<text x="290" y="502" text-anchor="middle" class="lbl" style="fill:#29506B">34 u</text></g>
+<text x="60" y="535" font-size="14">A badge with a lanyard slot, split in two by a <tspan font-weight="600">T-slot joint</tspan>.</text>
+<text x="60" y="555" font-size="14">The gap draws the T. The halves only fit each other:</text>
+<text x="60" y="575" font-size="14">host half and guest half, like the Roman <tspan font-style="italic">tessera</tspan>.</text>
+
+<g><rect x="540" y="90" width="520" height="260" class="thick"/>
+<line x1="540" y1="124" x2="1060" y2="124" class="thin"/>
+<circle cx="560" cy="107" r="10" class="thin" stroke-width="1.5"/><text x="560" y="111.5" text-anchor="middle" class="m" font-size="12" font-weight="500">2</text>
+<text x="578" y="112" class="m" font-size="13" font-weight="500">LOCKUPS</text></g>
+<svg x="570" y="140" width="64" height="64" viewBox="0 0 64 64"><use href="#markI"/></svg>
+<text x="636" y="185" font-size="40" font-weight="500">Tessra</text>
+<rect x="800" y="134" width="240" height="76" fill="#24221F"/>
+<svg x="814" y="140" width="64" height="64" viewBox="0 0 64 64"><use href="#markP"/></svg>
+<text x="880" y="185" font-size="40" font-weight="500" style="fill:#F4E8D8">Tessra</text>
+<rect x="560" y="226" width="480" height="108" fill="#163A57"/>
+<svg x="576" y="240" width="80" height="80" viewBox="0 0 64 64"><use href="#markP"/></svg>
+<text x="660" y="283" font-size="30" font-weight="600" style="fill:#F4E8D8">Every handshake counts.</text>
+<text x="660" y="309" class="m" font-size="14" style="fill:#B9D3EA">Recognised, with consent.</text>
+
+<g><rect x="1080" y="90" width="480" height="520" class="thick"/>
+<line x1="1080" y1="124" x2="1560" y2="124" class="thin"/>
+<circle cx="1100" cy="107" r="10" class="thin" stroke-width="1.5"/><text x="1100" y="111.5" text-anchor="middle" class="m" font-size="12" font-weight="500">3</text>
+<text x="1118" y="112" class="m" font-size="13" font-weight="500">COLOUR · THREE LAYERS OF THE BADGE</text></g>
+<rect x="1100" y="140" width="136" height="250" fill="#F4E8D8" stroke="#24221F" stroke-width="1.5"/>
+    <text x="1112" y="370" font-size="16" font-weight="600" style="fill:#24221F">Drawing Paper</text>
+    <text x="1100" y="414" class="lbl" font-weight="500">#F4E8D8</text><text x="1100" y="431" class="lbl sub">RGB565 0xF73A</text>
+    <text x="1100" y="448" class="lbl sub">Main · 70%</text><text x="1100" y="470" class="k" font-size="15">the page</text><rect x="1250" y="140" width="136" height="250" fill="#24221F" stroke="#24221F" stroke-width="1.5"/>
+    <text x="1262" y="370" font-size="16" font-weight="600" style="fill:#F4E8D8">Case Black</text>
+    <text x="1250" y="414" class="lbl" font-weight="500">#24221F</text><text x="1250" y="431" class="lbl sub">RGB565 0x2104</text>
+    <text x="1250" y="448" class="lbl sub">Second · 20%</text><text x="1250" y="470" class="k" font-size="15">the enclosure</text><rect x="1400" y="140" width="136" height="250" fill="#29506B" stroke="#24221F" stroke-width="1.5"/>
+    <text x="1412" y="370" font-size="16" font-weight="600" style="fill:#F4E8D8">Board Blue</text>
+    <text x="1400" y="414" class="lbl" font-weight="500">#29506B</text><text x="1400" y="431" class="lbl sub">RGB565 0x2A8D</text>
+    <text x="1400" y="448" class="lbl sub">Accent · 10%</text><text x="1400" y="470" class="k" font-size="15">the circuit board</text>
+<text x="1100" y="510" font-size="13">Contrast: black on paper 13.1 · blue on paper 7.1</text>
+<text x="1100" y="530" font-size="13">paper on badge screen (#163A57) 9.8. Badge text needs ≥ 7.</text>
+<text x="1100" y="560" font-size="13" class="sub">Flat colours only. Never brighten the blue.</text>
+
+<g><rect x="540" y="370" width="520" height="240" class="thick"/>
+<line x1="540" y1="404" x2="1060" y2="404" class="thin"/>
+<circle cx="560" cy="387" r="10" class="thin" stroke-width="1.5"/><text x="560" y="391.5" text-anchor="middle" class="m" font-size="12" font-weight="500">4</text>
+<text x="578" y="392" class="m" font-size="13" font-weight="500">TYPE</text></g>
+<text x="560" y="450" font-size="56" font-weight="600">Aa</text>
+<text x="650" y="430" font-size="20" font-weight="500">IBM Plex Sans</text><text x="650" y="450" class="lbl sub">everything you read · 0123456789</text>
+<text x="560" y="510" class="m" font-size="20">① FRONT VIEW · ≈ 55 mm</text><text x="560" y="530" class="lbl sub">IBM Plex Mono · labels, codes, data</text>
+<text x="560" y="575" class="k" font-size="24">tap the back, not the screen →</text><text x="900" y="575" class="lbl sub">Kalam · notes only</text>
+
+<g><rect x="40" y="630" width="480" height="330" class="thick"/>
+<line x1="40" y1="664" x2="520" y2="664" class="thin"/>
+<circle cx="60" cy="647" r="10" class="thin" stroke-width="1.5"/><text x="60" y="651.5" text-anchor="middle" class="m" font-size="12" font-weight="500">5</text>
+<text x="78" y="652" class="m" font-size="13" font-weight="500">DRAWING LANGUAGE</text></g>
+<line x1="64" y1="700" x2="200" y2="700" class="thick"/><text x="216" y="704" font-size="14" font-weight="500">Object outline</text><text x="380" y="704" class="lbl sub">2 px · 0.5 mm</text><line x1="64" y1="734" x2="200" y2="734" class="thin"/><text x="216" y="738" font-size="14" font-weight="500">Notes, dimensions</text><text x="380" y="738" class="lbl sub">1 px · 0.25 mm</text><line x1="64" y1="768" x2="200" y2="768" class="hid"/><text x="216" y="772" font-size="14" font-weight="500">Hidden part</text><text x="380" y="772" class="lbl sub">dashed</text><line x1="64" y1="802" x2="200" y2="802" class="ctr"/><text x="216" y="806" font-size="14" font-weight="500">Centre line</text><text x="380" y="806" class="lbl sub">chain</text>
+<g><line x1="64" y1="850" x2="300" y2="850" class="dim"/>
+<path d="M64 850l8-3.5v7zM300 850l-8-3.5v7z" fill="#29506B"/>
+<text x="182" y="867" text-anchor="middle" class="lbl" style="fill:#29506B">≈ 55 mm (provisional)</text></g>
+<circle cx="340" cy="905" r="2.5" fill="#24221F"/><path d="M340 905L380 880H490" class="thin"/><text x="384" y="874" class="lbl">CALLOUT</text>
+<rect x="64" y="890" width="250" height="40" class="thick"/><text x="76" y="915" class="lbl">TESSRA · DWG BR-01 · REV B</text>
+
+<g><rect x="540" y="630" width="260" height="330" class="thick"/>
+<line x1="540" y1="664" x2="800" y2="664" class="thin"/>
+<circle cx="560" cy="647" r="10" class="thin" stroke-width="1.5"/><text x="560" y="651.5" text-anchor="middle" class="m" font-size="12" font-weight="500">6</text>
+<text x="578" y="652" class="m" font-size="13" font-weight="500">ON THE BADGE</text></g>
+<svg x="600" y="680" width="150" height="200" viewBox="0 0 240 320"><rect width="240" height="320" fill="#163A57"/><rect width="240" height="320" fill="#163A57"/>
+<svg x="14" y="14" width="22" height="22" viewBox="0 0 64 64"><use href="#markP"/></svg>
+<text x="226" y="30" text-anchor="end" class="m" font-size="13" style="fill:#B9D3EA">82%</text>
+<text x="16" y="130" font-size="46" font-weight="600" style="fill:#F4E8D8">Ria</text>
+<text x="16" y="180" font-size="46" font-weight="600" style="fill:#F4E8D8">Shah</text>
+<text x="16" y="214" font-size="19" style="fill:#F4E8D8">Product Designer</text>
+<text x="16" y="240" font-size="17" style="fill:#B9D3EA">Pallav Looms</text>
+<rect x="16" y="262" width="104" height="30" rx="15" fill="#B9D3EA"/><circle cx="33" cy="277" r="5" fill="#2F6B3F"/>
+<text x="44" y="282" font-size="15" font-weight="500">Attendee</text></svg>
+<rect x="600" y="680" width="150" height="200" fill="none" stroke="#24221F" stroke-width="2"/>
+<text x="675" y="906" text-anchor="middle" class="lbl">240 × 320 · flat colour</text>
+<text x="675" y="924" text-anchor="middle" class="lbl sub">sample person</text>
+
+<g><rect x="820" y="630" width="340" height="330" class="thick"/>
+<line x1="820" y1="664" x2="1160" y2="664" class="thin"/>
+<circle cx="840" cy="647" r="10" class="thin" stroke-width="1.5"/><text x="840" y="651.5" text-anchor="middle" class="m" font-size="12" font-weight="500">7</text>
+<text x="858" y="652" class="m" font-size="13" font-weight="500">DON'T</text></g>
+<svg x="850" y="684" width="80" height="80" viewBox="0 0 64 64"><g transform="rotate(-18 32 32)"><use href="#markI" width="64" height="64"/></g></svg><path d="M854 688L926 760" stroke="#A3362A" stroke-width="3"/><text x="890" y="786" text-anchor="middle" class="lbl">rotated</text><svg x="950" y="684" width="80" height="80" viewBox="0 0 64 64"><use href="#markI" width="64" height="64"/><rect x="15" y="44.5" width="34" height="15.5" rx="4" fill="#29506B"/></svg><path d="M954 688L1026 760" stroke="#A3362A" stroke-width="3"/><text x="990" y="786" text-anchor="middle" class="lbl">two colours</text><svg x="1050" y="684" width="80" height="80" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#29506B"/><g transform="translate(9 9) scale(0.72)"><use href="#markP" width="64" height="64"/></g></svg><path d="M1054 688L1126 760" stroke="#A3362A" stroke-width="3"/><text x="1090" y="786" text-anchor="middle" class="lbl">in a circle</text>
+<text x="840" y="826" font-size="13">Don't curve the T, add NFC waves,</text>
+<text x="840" y="846" font-size="13">draw the mark sketchy, or use</text>
+<text x="840" y="866" font-size="13">bright "SaaS" blue.</text>
+<text x="840" y="904" class="k" font-size="16">the mark is clean;</text>
+<text x="840" y="924" class="k" font-size="16">only the world around it is sketched</text>
+
+<g>
+<rect x="1180" y="630" width="380" height="330" class="thick"/>
+<text x="1196" y="664" font-size="15" font-weight="600">The idea</text>
+<text x="1196" y="688" font-size="13">A Roman host and guest each kept half of a</text>
+<text x="1196" y="706" font-size="13">token, a <tspan font-style="italic">tessera</tspan>, to recognise each other.</text>
+<text x="1196" y="724" font-size="13">Tessra is that token for the trade-show floor.</text>
+<line x1="1180" y1="750" x2="1560" y2="750" class="thin"/><text x="1194" y="769" class="lbl sub">DRAWING</text><text x="1300" y="769" class="lbl" font-weight="500">Brand sheet</text><line x1="1180" y1="778" x2="1560" y2="778" class="thin"/><text x="1194" y="797" class="lbl sub">DWG NO.</text><text x="1300" y="797" class="lbl" font-weight="500">BR-01</text><line x1="1180" y1="806" x2="1560" y2="806" class="thin"/><text x="1194" y="825" class="lbl sub">REVISION</text><text x="1300" y="825" class="lbl" font-weight="500">B</text><line x1="1180" y1="834" x2="1560" y2="834" class="thin"/><text x="1194" y="853" class="lbl sub">DATE</text><text x="1300" y="853" class="lbl" font-weight="500">06 DEC 2026</text><line x1="1180" y1="862" x2="1560" y2="862" class="thin"/><text x="1194" y="881" class="lbl sub">DESIGN</text><text x="1300" y="881" class="lbl" font-weight="500">RCintel Design Studio</text>
+<text x="1194" y="922" font-size="11" class="sub">Tessra is a self-initiated product concept by</text>
+<text x="1194" y="937" font-size="11" class="sub">RCintel Design Studio. Not a commercial product.</text>
+</g>
+</svg>

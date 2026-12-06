@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessra Logo Round 2</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  co-founder design review: Devarsh's sketch, my redraws, honest verdict
+   IDEA   a sheet from the drawing set (DWG BR-03), numbered boxed panels
+   PICTURE his pen sketch beside the clean vector, then four options large
+   COLOUR Drawing Paper, Case Black, Board Blue accent
+   TYPE   IBM Plex Sans + Plex Mono labels + Kalam notes
+   LAYOUT boxed panels; four options in a row on laptop, two on tablet, one on phone */
+:root{color-scheme:light;--paper:#F4E8D8;--paper2:#FBF5EC;--ink:#24221F;--pencil:#6B655E;--rule:#D8CBB8;--board:#29506B;--deep:#163A57}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:600}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:0 0 8px;font-weight:600}
+h3{font-size:17px;margin:12px 0 4px;font-weight:600}
+p{margin:0 0 12px;max-width:66ch}
+.sheet{border:2px solid var(--ink);margin:24px 0}
+.tag{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);padding:10px 16px;font:500 14px "IBM Plex Mono",monospace}
+.tag b{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--ink);border-radius:50%;font-weight:500}
+.body{padding:clamp(16px,3vw,32px)}
+.pair{display:grid;grid-template-columns:minmax(0,1.2fr) auto minmax(0,1fr);gap:24px;align-items:center}
+.pair img{width:100%;border:1.5px solid var(--ink);display:block}
+.pair .arrow{font:30px Kalam,cursive;color:var(--board)}
+.pair svg{width:100%;max-width:300px}
+.hand{font-family:Kalam,cursive;color:var(--board);font-size:18px}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.opt{border:1.5px solid var(--ink);background:var(--paper2);padding:14px}
+.opt .big{aspect-ratio:1;display:grid;place-items:center;background:var(--paper);border:1px solid var(--rule)}
+.opt .big svg{width:78%;height:78%}
+.opt p{font-size:15px}
+.k{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;background:var(--board);color:var(--paper);font:500 13px "IBM Plex Mono",monospace;border-radius:3px;margin-right:4px}
+.pick{outline:3px solid var(--board);outline-offset:3px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+thead th{font:500 13px "IBM Plex Mono",monospace;color:var(--pencil);border-bottom:1.5px solid var(--ink)}
+tbody th{font-weight:500;white-space:nowrap}
+td.scr{background:var(--deep)}
+.locks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.lock{border:1.5px solid var(--ink);padding:18px;background:var(--paper2);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.lock svg{width:100%;height:auto}
+.wm{font:500 30px "IBM Plex Sans",sans-serif;letter-spacing:2px;fill:var(--ink)}
+.tagline{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;background:var(--ink);color:var(--paper);padding:clamp(20px,4vw,40px)}
+.tagline svg{width:clamp(70px,10vw,110px);height:auto}
+.tagline .line{font-size:clamp(28px,4vw,46px);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.tagline .sub{font:15px "IBM Plex Mono",monospace;color:#B9D3EA;margin-top:10px}
+.take{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.take li{margin-bottom:8px}
+.ask{background:var(--deep);color:var(--paper)}
+.ask .tag,.ask .tag b{border-color:var(--paper)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border:1.5px solid var(--ink);padding:10px 14px;font:13px "IBM Plex Mono",monospace;margin:24px 0 40px}
+@media(max-width:980px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.locks{grid-template-columns:1fr}}
+@media(max-width:640px){.opts,.take{grid-template-columns:1fr}.pair{grid-template-columns:1fr}.pair .arrow{transform:rotate(90deg);justify-self:center}.tagline{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>%SYM%</defs></svg>
+<div class="wrap">
+
+<section class="sheet">
+  <div class="tag"><b>①</b> TESSRA · LOGO ROUND 2 · YOUR T</div>
+  <div class="body">
+    <h1>Your T, drawn clean</h1>
+    <p>Your idea: the logo is the T of Tessra, and the top of the T is the badge. Here is your pen sketch next to a faithful vector version, then four directions to choose from.</p>
+    <div class="pair">
+      <img src="data:image/jpeg;base64,%SKETCH%" alt="Devarsh's pen sketch of a T-shaped logo with ESSRA written after it">
+      <div class="arrow">→</div>
+      <svg viewBox="0 0 64 64" role="img" aria-label="Version A, faithful vector of the sketch"><use href="#mA"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>②</b> FOUR DIRECTIONS</div>
+  <div class="body">
+    <div class="opts">%CARDS%</div>
+    <p class="hand" style="margin-top:14px">D and E are your "make it an ID card" note. The outlined one is my pick</p>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>③</b> AT REAL SIZES</div>
+  <div class="body">
+    <p>A logo has to survive being tiny: the browser tab (16 px), the badge screen (24 px) and a printed card. Look at the 16 px column: whatever you can't see there doesn't exist for most people.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Version</th><th>16 px · tab</th><th>24 px · badge</th><th>48 px</th><th>On the screen</th></tr></thead>
+      <tbody>%SIZES%</tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>④</b> AS THE T IN TESSRA</div>
+  <div class="body">
+    <p>Like your sketch: the mark stands in for the T and the name runs off its foot.</p>
+    <div class="locks">%LOCKS%</div>
+  </div>
+</section>
+
+<section class="sheet" style="border-color:var(--ink)">
+  <div class="tag"><b>⑤</b> YOUR TAGLINE</div>
+  <div class="tagline">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#pD"/></svg>
+    <div><div class="line">Every handshake counts.</div><div class="sub">Recognised, with consent.</div></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>⑥</b> MY TAKE</div>
+  <div class="body take">
+    <div>
+      <h2>The T is better than my token</h2>
+      <ul>
+        <li><b>It's a letter.</b> A T for Tessra is easier to remember and own than an abstract shape.</li>
+        <li><b>It's the product.</b> The top of the T is the badge with its lanyard slot. You see what we make.</li>
+        <li><b>It keeps the story.</b> In B, D and E the stem plugs into the card like the two halves of a tessera: two parts that only fit each other.</li>
+        <li><b>The flared foot</b> reads like the base of a Roman column. A quiet nod to where the name comes from.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Two things to watch</h2>
+      <ul>
+        <li><b>Tesla.</b> "Tessra" sounds close to Tesla, and Tesla's logo is also a T. Ours is boxy, a card on a column, so it looks nothing alike. Rule: never curve the top of our T.</li>
+        <li><b>Not a monitor.</b> My first ID-card try had a short stem and a wide foot, and it looked like a computer screen on a stand. The taller stem and narrow foot fixed it: keep the stem long.</li>
+        <li><b>Detail at small sizes.</b> E's photo square and lines are lovely large but turn to mush at 16 px. If we pick E, the tab icon uses D.</li>
+      </ul>
+      <h2 style="margin-top:18px">The tagline</h2>
+      <p>"Every handshake counts." is better than mine: warm, human, and about the result exhibitors pay for. "Recognised, with consent." moves under it as the line that explains how.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sheet ask">
+  <div class="tag"><b>⑦</b> PICK ONE</div>
+  <div class="body">
+    <p><b>My pick: D</b>, the plain ID card. It reads as a T and as an ID card, it stays clear at 16 px, and it carries the two-halves story. E is the friendlier option if you want the photo and name lines.</p>
+    <p>Tell me the letter, and I'll update the brand book, the badge screens and the logo files.</p>
+  </div>
+</section>
+
+<div class="foot"><span>TESSRA · DWG BR-03 · LOGO ROUND 2 · REV B · 6 DEC 2026</span><span>Tessra is a self-initiated product concept by RCintel Design Studio. Not a commercial product.</span></div>
+</div>
+</body>
+</html>

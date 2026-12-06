@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessra Logo Round 3</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  co-founder design review: your note, the fix, the verdict
+   IDEA   a sheet from the drawing set (DWG BR-04), numbered boxed panels
+   PICTURE before (badge on a stand) → after (badge on a lanyard), large
+   COLOUR Drawing Paper, Case Black, Board Blue accent
+   TYPE   IBM Plex Sans + Plex Mono labels + Kalam notes
+   LAYOUT before/after across the top; options and tests below; one column on phone */
+:root{color-scheme:light;--paper:#F4E8D8;--paper2:#FBF5EC;--ink:#24221F;--pencil:#6B655E;--rule:#D8CBB8;--board:#29506B;--deep:#163A57}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:600}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:0 0 8px;font-weight:600}
+h3{font-size:17px;margin:10px 0 4px;font-weight:600}
+p{margin:0 0 12px;max-width:66ch}
+.sheet{border:2px solid var(--ink);margin:24px 0}
+.tag{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);padding:10px 16px;font:500 14px "IBM Plex Mono",monospace}
+.tag b{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--ink);border-radius:50%;font-weight:500}
+.body{padding:clamp(16px,3vw,32px)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;margin-top:10px}
+.ba figure{margin:0;border:1.5px solid var(--ink);background:var(--paper2);padding:20px;text-align:center}
+.ba figure svg{width:min(260px,70%);height:auto}
+.ba figcaption{margin-top:8px}
+.arrow{font:34px Kalam,cursive;color:var(--board)}
+.no{color:#A3362A;font-weight:600}.yes{color:#2F6B3F;font-weight:600}
+.hand{font-family:Kalam,cursive;color:var(--board);font-size:18px}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.parts div{border-top:2px solid var(--ink);padding-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+thead th{font:500 13px "IBM Plex Mono",monospace;color:var(--pencil);border-bottom:1.5px solid var(--ink)}
+tbody th{font-weight:500;white-space:nowrap}
+td.scr{background:var(--deep)}
+.lock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.lock>div{border:1.5px solid var(--ink);padding:22px;background:var(--paper2);display:flex;align-items:center;justify-content:center;min-height:140px}
+.lock .dark{background:var(--ink)}
+.lock svg{width:100%;max-width:340px;height:auto}
+.wm{font:500 30px "IBM Plex Sans",sans-serif;letter-spacing:2px}
+.tagline{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;background:var(--deep);color:var(--paper);padding:clamp(20px,4vw,40px)}
+.tagline .line{font-size:clamp(28px,4vw,46px);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.tagline .sub{font:15px "IBM Plex Mono",monospace;color:#B9D3EA;margin-top:10px}
+.rej{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rej figure{margin:0;border:1.5px solid var(--ink);padding:14px;background:var(--paper2)}
+.rej figure>svg{display:block;margin:0 auto 6px}
+.rej figcaption{font-size:15px}
+.ask{background:var(--deep);color:var(--paper)}
+.ask .tag,.ask .tag b{border-color:var(--paper)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border:1.5px solid var(--ink);padding:10px 14px;font:13px "IBM Plex Mono",monospace;margin:24px 0 40px}
+@media(max-width:700px){.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.parts,.rej,.lock{grid-template-columns:1fr}.tagline{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mF2" viewBox="0 0 64 64"><defs><mask id="gF2"><rect width="64" height="64" fill="#fff"/><path d="M30 11H34Q37 11 37 14V22Q37 25 34 25H30Q27 25 27 22V14Q27 11 30 11Z" fill="none" stroke="#000" stroke-width="3.2"/></mask></defs><path fill="#24221F" d="M10 5H54Q58 5 58 9Q58 13 54 13H10Q6 13 6 9Q6 5 10 5Z M24.5 23H39.5Q43 23 43 26.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V26.5Q21 23 24.5 23Z" mask="url(#gF2)"/><path fill="#24221F" fill-rule="evenodd" d="M30 11H34Q37 11 37 14V22Q37 25 34 25H30Q27 25 27 22V14Q27 11 30 11Z M30.5 15H33.5V21H30.5Z"/></symbol><symbol id="pF2" viewBox="0 0 64 64"><defs><mask id="gpF2"><rect width="64" height="64" fill="#fff"/><path d="M30 11H34Q37 11 37 14V22Q37 25 34 25H30Q27 25 27 22V14Q27 11 30 11Z" fill="none" stroke="#000" stroke-width="3.2"/></mask></defs><path fill="#F4E8D8" d="M10 5H54Q58 5 58 9Q58 13 54 13H10Q6 13 6 9Q6 5 10 5Z M24.5 23H39.5Q43 23 43 26.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V26.5Q21 23 24.5 23Z" mask="url(#gpF2)"/><path fill="#F4E8D8" fill-rule="evenodd" d="M30 11H34Q37 11 37 14V22Q37 25 34 25H30Q27 25 27 22V14Q27 11 30 11Z M30.5 15H33.5V21H30.5Z"/></symbol><symbol id="mF" viewBox="0 0 64 64"><path fill="#24221F" fill-rule="evenodd" d="M10 5H54Q58 5 58 9V10Q58 14 54 14H10Q6 14 6 10V9Q6 5 10 5Z M28.5 16.5H35.5Q37 16.5 37 18V24H34V19.5H30V24H27V18Q27 16.5 28.5 16.5Z M24.5 22H39.5Q43 22 43 25.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V25.5Q21 22 24.5 22Z M28.5 26H35.5A1.5 1.5 0 0 1 35.5 29H28.5A1.5 1.5 0 0 1 28.5 26Z"/></symbol><symbol id="pF" viewBox="0 0 64 64"><path fill="#F4E8D8" fill-rule="evenodd" d="M10 5H54Q58 5 58 9V10Q58 14 54 14H10Q6 14 6 10V9Q6 5 10 5Z M28.5 16.5H35.5Q37 16.5 37 18V24H34V19.5H30V24H27V18Q27 16.5 28.5 16.5Z M24.5 22H39.5Q43 22 43 25.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V25.5Q21 22 24.5 22Z M28.5 26H35.5A1.5 1.5 0 0 1 35.5 29H28.5A1.5 1.5 0 0 1 28.5 26Z"/></symbol><symbol id="mG" viewBox="0 0 64 64"><path fill="#24221F" fill-rule="evenodd" d="M10 5H54Q58 5 58 9V27H51V14H13V27H6V9Q6 5 10 5Z M28.5 16.5H35.5Q37 16.5 37 18V24H34V19.5H30V24H27V18Q27 16.5 28.5 16.5Z M24.5 22H39.5Q43 22 43 25.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V25.5Q21 22 24.5 22Z M28.5 26H35.5A1.5 1.5 0 0 1 35.5 29H28.5A1.5 1.5 0 0 1 28.5 26Z"/></symbol><symbol id="pG" viewBox="0 0 64 64"><path fill="#F4E8D8" fill-rule="evenodd" d="M10 5H54Q58 5 58 9V27H51V14H13V27H6V9Q6 5 10 5Z M28.5 16.5H35.5Q37 16.5 37 18V24H34V19.5H30V24H27V18Q27 16.5 28.5 16.5Z M24.5 22H39.5Q43 22 43 25.5V56.5Q43 60 39.5 60H24.5Q21 60 21 56.5V25.5Q21 22 24.5 22Z M28.5 26H35.5A1.5 1.5 0 0 1 35.5 29H28.5A1.5 1.5 0 0 1 28.5 26Z"/></symbol><symbol id="mH" viewBox="0 0 64 64"><path fill="#24221F" fill-rule="evenodd" d="M9 6H55Q58 6 58 9Q58 12 55 12H9Q6 12 6 9Q6 6 9 6Z M29 12H35V22H32.8V14.2H31.2V22H29Z M22.5 20H41.5Q45 20 45 23.5V56.5Q45 60 41.5 60H22.5Q19 60 19 56.5V23.5Q19 20 22.5 20Z M27 23.5H37A1.5 1.5 0 0 1 37 26.5H27A1.5 1.5 0 0 1 27 23.5Z M25 33H39V45H25Z"/></symbol><symbol id="pH" viewBox="0 0 64 64"><path fill="#F4E8D8" fill-rule="evenodd" d="M9 6H55Q58 6 58 9Q58 12 55 12H9Q6 12 6 9Q6 6 9 6Z M29 12H35V22H32.8V14.2H31.2V22H29Z M22.5 20H41.5Q45 20 45 23.5V56.5Q45 60 41.5 60H22.5Q19 60 19 56.5V23.5Q19 20 22.5 20Z M27 23.5H37A1.5 1.5 0 0 1 37 26.5H27A1.5 1.5 0 0 1 27 23.5Z M25 33H39V45H25Z"/></symbol><symbol id="mD" viewBox="0 0 64 64"><path fill="#24221F" fill-rule="evenodd" d="M14 4H50Q54 4 54 8V27.5Q54 31.5 50 31.5H38.5V27H25.5V31.5H14Q10 31.5 10 27.5V8Q10 4 14 4Z M27.5 7.2H36.5A1.4 1.4 0 0 1 36.5 10H27.5A1.4 1.4 0 0 1 27.5 7.2Z"/><path fill="#24221F" d="M27.5 29H36.5V50Q36.5 57 46 58V60H18V58Q27.5 57 27.5 50Z"/></symbol><symbol id="pD" viewBox="0 0 64 64"><path fill="#F4E8D8" fill-rule="evenodd" d="M14 4H50Q54 4 54 8V27.5Q54 31.5 50 31.5H38.5V27H25.5V31.5H14Q10 31.5 10 27.5V8Q10 4 14 4Z M27.5 7.2H36.5A1.4 1.4 0 0 1 36.5 10H27.5A1.4 1.4 0 0 1 27.5 7.2Z"/><path fill="#F4E8D8" d="M27.5 29H36.5V50Q36.5 57 46 58V60H18V58Q27.5 57 27.5 50Z"/></symbol></defs></svg>
+<div class="wrap">
+
+<section class="sheet">
+  <div class="tag"><b>①</b> TESSRA · LOGO ROUND 3 · ON A LANYARD</div>
+  <div class="body">
+    <h1>From a screen on a stand to a badge on a lanyard</h1>
+    <p>You were right: at a glance, the ID-card T read as a desktop monitor. A monitor has the screen on top and a stand below. So I flipped it: the crossbar is now the lanyard strap, and the badge hangs from it. Same letter T, completely different object.</p>
+    <div class="ba">
+      <figure><svg width="220" height="220" viewBox="0 0 64 64" aria-hidden="true"><use href="#mD"/></svg><figcaption><span class="no">Before ✗</span> card on a stand: reads as a monitor</figcaption></figure>
+      <div class="arrow">→</div>
+      <figure><svg width="220" height="220" viewBox="0 0 64 64" aria-hidden="true"><use href="#mF2"/></svg><figcaption><span class="yes">Now ✓</span> badge on a lanyard: reads as what we make</figcaption></figure>
+    </div>
+    <div class="parts">
+      <div><h3>The strap</h3><p>The crossbar of the T is the lanyard, worn round the neck.</p></div>
+      <div><h3>The ring</h3><p>Two parts linked together: the tessera idea of two halves that belong to each other.</p></div>
+      <div><h3>The badge</h3><p>The stem of the T is the badge itself, in its real tall proportions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>②</b> AT REAL SIZES</div>
+  <div class="body">
+    <p>Browser tab (16 px), badge screen (24 px), printed card. The new mark still reads as a T at the smallest size.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Version</th><th>16 px · tab</th><th>24 px · badge</th><th>48 px</th><th>On the screen</th></tr></thead>
+      <tbody><tr><th scope="row">New: lanyard</th><td><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><use href="#mF2"/></svg></td><td><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><use href="#mF2"/></svg></td><td><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><use href="#mF2"/></svg></td><td class="scr"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><use href="#pF2"/></svg></td></tr><tr><th scope="row">Before: stand</th><td><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><use href="#mD"/></svg></td><td><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><use href="#mD"/></svg></td><td><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><use href="#mD"/></svg></td><td class="scr"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><use href="#pD"/></svg></td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>③</b> AS THE T IN TESSRA</div>
+  <div class="body lock">
+    <div><svg viewBox="0 0 240 64" role="img" aria-label="TESSRA wordmark with the lanyard T"><use href="#mF2" width="64" height="64"/><text x="58" y="59" class="wm" fill="#24221F">ESSRA</text></svg></div>
+    <div class="dark"><svg viewBox="0 0 240 64" role="img" aria-label="TESSRA wordmark reversed out on black"><use href="#pF2" width="64" height="64"/><text x="58" y="59" class="wm" fill="#F4E8D8">ESSRA</text></svg></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>④</b> WITH YOUR TAGLINE</div>
+  <div class="tagline">
+    <svg width="110" height="110" viewBox="0 0 64 64" aria-hidden="true"><use href="#pF2"/></svg>
+    <div><div class="line">Every handshake counts.</div><div class="sub">Recognised, with consent.</div></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>⑤</b> WHAT ELSE I TRIED</div>
+  <div class="body">
+    <div class="rej">
+      <figure><svg width="120" height="120" viewBox="0 0 64 64" aria-hidden="true"><use href="#mG"/></svg><figcaption><span class="no">✗</span> Strap with two drops, like your first sketch's legs. Reads as a clothes rail, or worse, a gallows.</figcaption></figure>
+      <figure><svg width="120" height="120" viewBox="0 0 64 64" aria-hidden="true"><use href="#mH"/></svg><figcaption><span class="no">✗</span> Badge with a screen window. Reads as a phone hanging on a cord.</figcaption></figure>
+      <figure><svg width="120" height="120" viewBox="0 0 64 64" aria-hidden="true"><use href="#mF"/></svg><figcaption><span class="hand">close</span> Same idea with a square clip. The ring in the final version is cleaner and says "linked".</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sheet ask">
+  <div class="tag"><b>⑥</b> YOUR CALL</div>
+  <div class="body">
+    <p><b>My pick: the lanyard T.</b> It's a T, it's a badge on a lanyard, and it holds up at 16 px. If you approve it, I'll put it into the brand book, the badge screens and the logo files.</p>
+  </div>
+</section>
+
+<div class="foot"><span>TESSRA · DWG BR-04 · LOGO ROUND 3 · REV C · 6 DEC 2026</span><span>Tessra is a self-initiated product concept by RCintel Design Studio. Not a commercial product.</span></div>
+</div>
+</body>
+</html>

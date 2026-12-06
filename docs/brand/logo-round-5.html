@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessra Logo Round 5</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  co-founder design review: your note, the fix, the verdict
+   IDEA   a sheet from the drawing set (DWG BR-06), numbered boxed panels
+   PICTURE your keyed token → the precise T, with a construction drawing
+   COLOUR Drawing Paper, Case Black, Board Blue accent
+   TYPE   IBM Plex Sans + Plex Mono labels + Kalam notes
+   LAYOUT before/after across the top; options and tests below; one column on phone */
+:root{color-scheme:light;--paper:#F4E8D8;--paper2:#FBF5EC;--ink:#24221F;--pencil:#6B655E;--rule:#D8CBB8;--board:#29506B;--deep:#163A57}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:600}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:0 0 8px;font-weight:600}
+h3{font-size:17px;margin:10px 0 4px;font-weight:600}
+p{margin:0 0 12px;max-width:66ch}
+.sheet{border:2px solid var(--ink);margin:24px 0}
+.tag{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);padding:10px 16px;font:500 14px "IBM Plex Mono",monospace}
+.tag b{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--ink);border-radius:50%;font-weight:500}
+.body{padding:clamp(16px,3vw,32px)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;margin-top:10px}
+.ba figure{margin:0;border:1.5px solid var(--ink);background:var(--paper2);padding:20px;text-align:center}
+.ba figure svg{width:min(260px,70%);height:auto}
+.ba figcaption{margin-top:8px}
+.arrow{font:34px Kalam,cursive;color:var(--board)}
+.no{color:#A3362A;font-weight:600}.yes{color:#2F6B3F;font-weight:600}
+.hand{font-family:Kalam,cursive;color:var(--board);font-size:18px}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.parts div{border-top:2px solid var(--ink);padding-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+thead th{font:500 13px "IBM Plex Mono",monospace;color:var(--pencil);border-bottom:1.5px solid var(--ink)}
+tbody th{font-weight:500;white-space:nowrap}
+td.scr{background:var(--deep)}
+.lock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.lock>div{border:1.5px solid var(--ink);padding:22px;background:var(--paper2);display:flex;align-items:center;justify-content:center;min-height:140px}
+.lock .dark{background:var(--ink)}
+.lock svg{width:100%;max-width:340px;height:auto}
+.wm{font:500 30px "IBM Plex Sans",sans-serif;letter-spacing:2px}
+.tagline{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;background:var(--deep);color:var(--paper);padding:clamp(20px,4vw,40px)}
+.tagline .line{font-size:clamp(28px,4vw,46px);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.tagline .sub{font:15px "IBM Plex Mono",monospace;color:#B9D3EA;margin-top:10px}
+.rej{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rej figure{margin:0;border:1.5px solid var(--ink);padding:14px;background:var(--paper2)}
+.rej figure>svg{display:block;margin:0 auto 6px}
+.rej figcaption{font-size:15px}
+.ask{background:var(--deep);color:var(--paper)}
+.ask .tag,.ask .tag b{border-color:var(--paper)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border:1.5px solid var(--ink);padding:10px 14px;font:13px "IBM Plex Mono",monospace;margin:24px 0 40px}
+@media(max-width:700px){.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.parts,.rej,.lock{grid-template-columns:1fr}.tagline{grid-template-columns:1fr}}
+.note{font-size:14px;color:var(--pencil)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mK" viewBox="0 0 64 64">
+  
+  <defs>
+    <mask id="cutK">
+      <rect width="64" height="64" fill="#fff"/>
+      <path d="M10 35 H26.5 V29.5 H37.5 V35 H54" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="miter"/>
+      <rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#cutK)"/>
+</symbol><symbol id="pK" viewBox="0 0 64 64">
+  
+  <defs>
+    <mask id="cutpK">
+      <rect width="64" height="64" fill="#fff"/>
+      <path d="M10 35 H26.5 V29.5 H37.5 V35 H54" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="miter"/>
+      <rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#cutpK)"/>
+</symbol><symbol id="mT3" viewBox="0 0 64 64"><defs><mask id="cutT3"><rect width="64" height="64" fill="#fff"/><path d="M10 44H28.5V30H20.5V23H43.5V30H35.5V44H54" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="miter"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#cutT3)"/></symbol><symbol id="pT3" viewBox="0 0 64 64"><defs><mask id="cutpT3"><rect width="64" height="64" fill="#fff"/><path d="M10 44H28.5V30H20.5V23H43.5V30H35.5V44H54" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="miter"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#cutpT3)"/></symbol><symbol id="mT4" viewBox="0 0 64 64"><defs><mask id="cutT4"><rect width="64" height="64" fill="#fff"/><rect x="0" y="22" width="64" height="4" fill="#000"/><rect x="29.5" y="22" width="5" height="28" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#cutT4)"/></symbol><symbol id="pT4" viewBox="0 0 64 64"><defs><mask id="cutpT4"><rect width="64" height="64" fill="#fff"/><rect x="0" y="22" width="64" height="4" fill="#000"/><rect x="29.5" y="22" width="5" height="28" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#cutpT4)"/></symbol><symbol id="mT5" viewBox="0 0 64 64"><defs><mask id="cutT5"><rect width="64" height="64" fill="#fff"/><rect x="0" y="21" width="64" height="5" fill="#000"/><rect x="28.75" y="21" width="6.5" height="29" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#cutT5)"/></symbol><symbol id="pT5" viewBox="0 0 64 64"><defs><mask id="cutpT5"><rect width="64" height="64" fill="#fff"/><rect x="0" y="21" width="64" height="5" fill="#000"/><rect x="28.75" y="21" width="6.5" height="29" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#cutpT5)"/></symbol><symbol id="mT6" viewBox="0 0 64 64"><defs><mask id="cutT6"><rect width="64" height="64" fill="#fff"/><rect x="0" y="22" width="64" height="4.5" fill="#000"/><rect x="29" y="22" width="6" height="22" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#24221F" mask="url(#cutT6)"/></symbol><symbol id="pT6" viewBox="0 0 64 64"><defs><mask id="cutpT6"><rect width="64" height="64" fill="#fff"/><rect x="0" y="22" width="64" height="4.5" fill="#000"/><rect x="29" y="22" width="6" height="22" fill="#000"/><rect x="27" y="9" width="10" height="3.2" rx="1.6" fill="#000"/></mask></defs><rect x="15" y="4" width="34" height="56" rx="6" fill="#F4E8D8" mask="url(#cutpT6)"/></symbol></defs></svg>
+<div class="wrap">
+
+<section class="sheet">
+  <div class="tag"><b>①</b> TESSRA · LOGO ROUND 5 · A PRECISE T</div>
+  <div class="body">
+    <h1>Back to the split token, with an exact T</h1>
+    <p>You picked the keyed badge from round 1 and asked for a more precise T. In that version the key was just a square bump. I tried two ways to make it a real capital T.</p>
+    <div class="ba">
+      <figure><svg width="200" height="200" viewBox="0 0 64 64" aria-hidden="true"><use href="#mK"/></svg><figcaption><b>Round 1 · keyed.</b> Two halves, but the joint is a bump, not a T.</figcaption></figure>
+      <div class="arrow">→</div>
+      <figure><svg width="200" height="200" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT5"/></svg><figcaption><span class="yes">T5 ✓</span> The gap between the halves <b>is</b> the T: a cut straight across, and a slot down the middle.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>②</b> TWO WAYS TO DRAW THE T</div>
+  <div class="body">
+    <div class="rej">
+      <figure><svg width="150" height="150" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT3"/></svg><figcaption><b>T3 · T-slot joint.</b> A real engineering joint: a T-shaped key slides into a T-shaped slot, so the halves lock. The T is drawn as an outline, and the lines running to the edges make it read a bit like 工.</figcaption></figure>
+      <figure><svg width="150" height="150" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT4"/></svg><figcaption><b>T4 · T in the gap.</b> The T is empty space between two parts: a cap with the lanyard slot, and the body. Thin and elegant.</figcaption></figure>
+      <figure><svg width="150" height="150" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT5"/></svg><figcaption><b>T5 · T in the gap, bolder.</b> Same idea with slightly heavier strokes, so the T stays sharp on a browser tab and the badge screen.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>③</b> AT REAL SIZES</div>
+  <div class="body">
+    <p>At 16 px the round 1 mark loses its joint, T3 turns into a tangle, and T5 is still a clean T on a badge.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Version</th><th>16 px · tab</th><th>24 px · badge</th><th>48 px</th><th>On the screen</th></tr></thead>
+      <tbody><tr><th scope="row">Your pick · keyed</th><td><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><use href="#mK"/></svg></td><td><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><use href="#mK"/></svg></td><td><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><use href="#mK"/></svg></td><td class="scr"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><use href="#pK"/></svg></td></tr><tr><th scope="row">T3 · T-slot</th><td><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT3"/></svg></td><td><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT3"/></svg></td><td><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT3"/></svg></td><td class="scr"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><use href="#pT3"/></svg></td></tr><tr><th scope="row">T5 · T in the gap</th><td><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT5"/></svg></td><td><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT5"/></svg></td><td><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><use href="#mT5"/></svg></td><td class="scr"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><use href="#pT5"/></svg></td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>④</b> CONSTRUCTION · WHY IT'S PRECISE</div>
+  <div class="body grid">
+    <svg viewBox="0 0 420 330" style="width:100%;max-width:640px;display:block;margin:0 auto" role="img" aria-label="Construction drawing of T5 with its measurements">
+      <g stroke="#D8CBB8" stroke-width="0.6">
+        <line x1="90" y1="16" x2="90" y2="304"/><line x1="226" y1="16" x2="226" y2="304"/><line x1="158" y1="8" x2="158" y2="312" stroke="#6B655E" stroke-dasharray="8 3 2 3"/>
+      </g>
+      <use href="#mT5" x="30" y="0" width="256" height="256" transform="translate(0 24) scale(1 1)"/>
+      <g font-family="IBM Plex Mono" font-size="11" fill="#24221F" stroke="none">
+        <path d="M90 308H226" stroke="#29506B"/><path d="M90 308l6-3v6zM226 308l-6-3v6z" fill="#29506B"/><text x="158" y="324" text-anchor="middle" fill="#29506B">card 34 u</text>
+        <path d="M226 118H330" stroke="#24221F" stroke-width="0.6"/><text x="334" y="114">crossbar</text><text x="334" y="127" fill="#6B655E">5 u thick</text>
+        <path d="M168 200H330" stroke="#24221F" stroke-width="0.6"/><text x="334" y="196">stem</text><text x="334" y="209" fill="#6B655E">6.5 u wide</text>
+        <path d="M200 70H330" stroke="#24221F" stroke-width="0.6"/><text x="334" y="66">cap + slot</text><text x="334" y="79" fill="#6B655E">host half</text>
+        <path d="M200 260H330" stroke="#24221F" stroke-width="0.6"/><text x="334" y="256">body</text><text x="334" y="269" fill="#6B655E">guest half</text>
+      </g>
+    </svg>
+    <p class="note" style="margin-top:12px">The stem is a little wider than the crossbar on purpose: our eyes see vertical strokes as thinner, so type designers thicken them to make a T look even. The T sits on the badge's centre line, and the stem stops short of the bottom, so the body stays one piece.</p>
+  </div>
+</section>
+
+<section class="sheet">
+  <div class="tag"><b>⑤</b> WITH THE NAME AND TAGLINE</div>
+  <div class="body lock">
+    <div><svg viewBox="0 0 250 64" role="img" aria-label="T5 mark with the Tessra wordmark"><use href="#mT5" width="64" height="64"/><text x="62" y="45" class="wm" fill="#24221F" style="letter-spacing:0">Tessra</text></svg></div>
+    <div class="dark"><svg viewBox="0 0 250 64" role="img" aria-label="T5 mark with the Tessra wordmark on black"><use href="#pT5" width="64" height="64"/><text x="62" y="45" class="wm" fill="#F4E8D8" style="letter-spacing:0">Tessra</text></svg></div>
+  </div>
+  <div class="tagline">
+    <svg width="110" height="110" viewBox="0 0 64 64" aria-hidden="true"><use href="#pT5"/></svg>
+    <div><div class="line">Every handshake counts.</div><div class="sub">Recognised, with consent.</div></div>
+  </div>
+</section>
+
+<section class="sheet ask">
+  <div class="tag"><b>⑥</b> YOUR CALL</div>
+  <div class="body">
+    <p><b>My pick: T5.</b> It's your split token, the T is exact, and it's the only version that stays a clean T at 16 px. The story gets simpler too: the T is the space where the host half and the guest half meet.</p>
+  </div>
+</section>
+
+<div class="foot"><span>TESSRA · DWG BR-06 · LOGO ROUND 5 · REV E · 6 DEC 2026</span><span>Tessra is a self-initiated product concept by RCintel Design Studio. Not a commercial product.</span></div>
+</div>
+</body>
+</html>

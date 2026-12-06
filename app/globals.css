@@ -1,0 +1,59 @@
+/* Token values come from lib/tokens.ts, injected as CSS variables in app/layout.tsx. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-paper);
+  color: var(--color-case-black);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-feature-settings: "tnum" 1; /* tabular numerals: numbers line up in tables and charts */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-board);
+  outline-offset: 2px;
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-rule);
+  padding: var(--space-5) var(--space-6);
+}
+
+.disclaimer {
+  font-size: 0.875rem;
+  color: var(--color-pencil);
+}
+
+.wrap {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+.mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
