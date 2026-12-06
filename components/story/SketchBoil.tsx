@@ -24,14 +24,22 @@ export function SketchBoil() {
     });
     filters.forEach((f) => f.ownerSVGElement && io.observe(f.ownerSVGElement));
     let frame = 0;
-    const timer = window.setInterval(() => {
+    let timer = 0;
+    // decoration waits its turn: start once the hero intro has played and the browser is idle
+    const begin = () => {
+      timer = window.setInterval(step, 1000 / FPS);
+    };
+    const step = () => {
       if (document.hidden) return;
       frame = (frame + 1) % FRAMES;
       filters.forEach((f) => {
         if (onScreen.get(f)) f.setAttribute("seed", String(Number(f.dataset.boil) + frame * 13));
       });
-    }, 1000 / FPS);
+    };
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1));
+    const delay = window.setTimeout(() => ric(begin), 3500);
     return () => {
+      window.clearTimeout(delay);
       window.clearInterval(timer);
       io.disconnect();
     };
