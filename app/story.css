@@ -187,6 +187,10 @@ html:not([data-board]) .board:not(.is-on) {
   justify-content: center;
   max-width: 34rem;
 }
+/* beats with more to draw get more scroll */
+.beat--long {
+  min-height: 190vh;
+}
 .beat--hero {
   min-height: calc(100svh - 70px);
   padding-top: 6vh;
@@ -738,3 +742,114 @@ html:not([data-js]) .bar {
 .actor [data-num] { transition: opacity 0.3s ease; }
 /* the badge's own text is part of the object, not a label that waits for the pen */
 .stage .actor text { opacity: 1; }
+
+/* ---------- the design review on sketch v0 (beat 3) ---------- */
+/* the counter: only the latest number shows */
+.stage .ctr.on:has(~ .ctr.on) {
+  opacity: 0;
+}
+.stage .ctr-note {
+  opacity: 0;
+}
+.stage .board.faded .ctr-note {
+  opacity: 1;
+}
+/* once the pen redraws it as Rev A, the sketch and its circles step back */
+.stage .board .fades {
+  transition: opacity 0.6s ease;
+}
+.stage .board.faded .fades {
+  opacity: 0.13 !important;
+}
+.stage .board .after-fade {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.stage .board.faded .after-fade {
+  opacity: 1;
+}
+
+/* ---------- margin notes: a question in blue pencil that opens the decision ---------- */
+.mnote {
+  margin-top: var(--space-6);
+  max-width: 30rem;
+}
+.mnote summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 400 1.15rem/1.3 var(--font-note), cursive;
+  color: var(--color-board);
+  padding: 4px 0;
+  border-bottom: 1.5px dashed var(--color-board);
+}
+.mnote summary::-webkit-details-marker {
+  display: none;
+}
+.mnote summary::before {
+  content: "✎";
+  font-size: 1rem;
+}
+.mnote summary::after {
+  content: "+";
+  font-family: var(--font-mono), monospace;
+  margin-left: 4px;
+  transition: transform 0.2s ease;
+}
+.mnote[open] summary::after {
+  transform: rotate(45deg);
+}
+.mnote-body {
+  margin-top: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-paper-light);
+  border: 1.5px solid var(--color-board);
+  border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
+  font-size: 0.95rem;
+  animation: mnote-in 0.3s ease;
+}
+.mnote-more {
+  display: inline-block;
+  margin-top: var(--space-3);
+  font: 400 1.05rem/1.2 var(--font-note), cursive;
+  color: var(--color-board);
+}
+@keyframes mnote-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mnote-body {
+    animation: none;
+  }
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+.header-nav a:first-child:not(.header-link) {
+  font: 400 1.1rem/1 var(--font-note), cursive;
+  color: var(--color-board);
+}
+@media (max-width: 899px) {
+  /* phones: room for one link; the concept line is in the hero and the footer */
+  .header-nav .header-link {
+    display: none;
+  }
+  .header-nav a:first-child:not(.header-link) {
+    white-space: nowrap;
+  }
+}
+.stage .no-mask {
+  display: none;
+}
+/* the travelling badge stays hidden until its first pose is set */
+.stage .actor:not(.ready) {
+  visibility: hidden;
+}

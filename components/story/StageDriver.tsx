@@ -7,16 +7,19 @@
 // washes (data-at) arrive when the stroke before them is finished.
 // Reduced motion: every drawing is shown complete; only the board changes.
 
+import { whenNear } from "./whenNear";
 import { useEffect } from "react";
 
 type Item = { el: SVGPathElement; start: number; len: number };
-type Board = { g: SVGGElement; items: Item[]; total: number; at: { el: Element; at: number }[]; cur: number; done: number };
+type Board = { g: SVGGElement; items: Item[]; total: number; at: { el: Element; at: number }[]; cur: number; done: number; fadeAfter: number };
 
 export function StageDriver() {
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const svg = document.querySelector<SVGSVGElement>("svg.stage");
     if (!svg) return;
+    // set up only when the board is about to scroll into view
+    return whenNear(svg, () => {
     const frame = svg.parentElement!;
     const sections = Array.from(document.querySelectorAll<HTMLElement>("[data-beat-key]"));
     const boards = new Map<string, Board>();
@@ -27,13 +30,14 @@ export function StageDriver() {
       let total = 0;
       const items = paths.map((el) => {
         // short strokes still take a moment; long ones take longer
-        const len = Math.max(18, el.getTotalLength());
+        const len = Math.max(18, el.getTotalLength()) * (Number(el.dataset.w) || 1);
         const it = { el, start: total, len };
         total += len;
         return it;
       });
       const at = Array.from(g.querySelectorAll("[data-at]")).map((el) => ({ el, at: Number((el as HTMLElement).dataset.at) }));
-      boards.set(g.dataset.board!, { g, items, total, at, cur: reduce ? 1 : 0, done: -2 });
+      const fa = g.dataset.fadeAfter;
+      boards.set(g.dataset.board!, { g, items, total, at, cur: reduce ? 1 : 0, done: -2, fadeAfter: fa ? Number(fa) : Infinity });
     });
 
     const paint = (b: Board) => {
@@ -50,6 +54,8 @@ export function StageDriver() {
       if (last !== b.done) {
         b.done = last;
         for (const a of b.at) a.el.classList.toggle("on", a.at <= last);
+        // the sketch steps back once the pen starts redrawing it as Rev A
+        b.g.classList.toggle("faded", last >= b.fadeAfter);
       }
     };
 
@@ -118,6 +124,7 @@ export function StageDriver() {
       window.removeEventListener("resize", kick);
       cancelAnimationFrame(raf);
     };
+    });
   }, []);
   return null;
 }

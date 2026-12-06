@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import CaseStudy, { meta } from "@/content/case-study.mdx";
+import { Mark } from "@/components/story/Mark";
+import "../story.css";
+import "./case-study.css";
+
+export const metadata: Metadata = {
+  title: "Tessra case study — RCintel Design Studio (concept)",
+  description: meta.subtitle,
+};
+
+// The full case study. The words live in content/case-study.mdx so the same file can move into
+// rcintel.vercel.app; this page only gives it the Tessra notebook look.
+export default function Page() {
+  return (
+    <div className="cs">
+      <header className="story-header">
+        <Link href="/" className="lockup" aria-label="Tessra, back to the story">
+          <Mark className="lockup-mark" />
+          <span>Tessra</span>
+        </Link>
+        <a href="https://rcintel.vercel.app" className="header-link">
+          A concept by RCintel Design Studio
+        </a>
+      </header>
+      <article className="cs-article">
+        <p className="panel-label">
+          <span className="panel-num" aria-hidden="true">
+            ✎
+          </span>
+          Case study
+        </p>
+        <h1>{meta.title}</h1>
+        <p className="lede">{meta.subtitle}</p>
+        <p className="cs-meta">{meta.line}</p>
+        <CaseStudy />
+        <p className="cs-back">
+          <Link href="/">← Back to the Tessra story</Link>
+        </p>
+      </article>
+    </div>
+  );
+}

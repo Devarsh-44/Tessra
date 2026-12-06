@@ -152,6 +152,77 @@ export function drawWaste(p: Pen) {
   p.t(330, 672, "Did they agree to a call?", "lbl-b", { size: 20 });
 }
 
+/** 3 · The sketch: the design review, in blue pencil, on the original concept sketch v0.
+ *  Ten issues are circled and numbered ("found n/10"), then ticked off as they are fixed
+ *  ("fixed n/10", one left open for Rev B), then the sketch steps back and the pen redraws
+ *  the badge as Rev A on top of it. Issues: docs/brand/04-product-design-record.md. */
+export function drawSketch(p: Pen) {
+  const k = 600 / 1536; // sketch pixels → board
+  const Y0 = 122;
+  const at = (x: number, y: number): Pt => [x * k, Y0 + y * k];
+  // [where on the sketch (sketch px), circle radius, the issue, the fix]
+  const issues: [number, number, number, string, string][] = [
+    [1250, 325, 22, "NFC tag behind the battery", "back cover + ferrite"],
+    [170, 725, 22, "NFC coil drawn on the PCB", "sticker tag"],
+    [1290, 519, 18, "500 mAh battery", "≈ 1,000 mAh"],
+    [628, 245, 20, "Metal-look case blocks radio", "plastic, same look"],
+    [990, 320, 22, "Clear, glossy front", "matte window"],
+    [262, 355, 16, "Tiny QR beside the photo", "its own screen"],
+    [425, 275, 18, "Gradient waves band on RGB565", "flat colour"],
+    [620, 700, 24, "Single lug: badge spins", "open · Rev B"],
+    [845, 320, 22, "Buttons on the side", "front only"],
+    [628, 490, 18, "USB-C without CC resistors", "5.1 kΩ added"],
+  ];
+  const OPEN = 7; // the one not fixed inside: it would change the outside
+
+  p.t(300, Y0 - 12, "Concept sketch v0, AI-assisted.", "lbl-s", { anchor: "middle", size: 14 });
+  p.raw(<image key="v0" className="fades" data-href="/story/tessra-concept-sketch-v0-1600.webp" x="0" y={Y0} width="600" height="400" />);
+
+  // the review counter, top left (only the latest number shows)
+  p.s(RR(14, 14, 196, 84, 6), "blue");
+  p.t(26, 36, "DESIGN REVIEW", "mono-s", { size: 11 });
+
+  // list of issues under the sketch, two columns
+  const row = (i: number): Pt => [i < 5 ? 22 : 312, 548 + (i % 5) * 34];
+
+  // 1. find: circle each issue and number it (the pen lingers: each mark is a decision)
+  p.weight = 9;
+  issues.forEach(([x, y, r, issue], i) => {
+    const [cx, cy] = at(x, y);
+    p.s(C(cx, cy, r), "blue", 2.4, "fades");
+    p.s(C(cx + r * 0.8, cy - r * 0.95, 8), "blue", 1.4, "fades");
+    p.t(cx + r * 0.8, cy - r * 0.95 + 4, String(i + 1), "lbl-b fades", { anchor: "middle", size: 11 });
+    const [lx, ly] = row(i);
+    p.t(lx, ly, `${i + 1}  ${issue}`, "lbl-k", { size: 14 });
+    p.t(26, 66, `found ${i + 1}/10`, "lbl-b ctr", { size: 24 });
+  });
+
+  // 2. fix: tick them off; one stays open
+  p.weight = 22;
+  let fixed = 0;
+  issues.forEach(([, , , , fix], i) => {
+    const [lx, ly] = row(i);
+    if (i === OPEN) {
+      p.s(L(lx - 14, ly - 5, lx - 4, ly - 5), "blue", 2);
+      p.t(lx + 18, ly + 15, `→ ${fix}`, "lbl-s", { size: 12 });
+      return;
+    }
+    p.s(P([[lx - 16, ly - 6], [lx - 11, ly - 1], [lx - 3, ly - 13]]), "blue", 2.2);
+    p.t(lx + 18, ly + 15, `→ ${fix}`, "lbl-b", { size: 12 });
+    fixed++;
+    p.t(26, 66, `fixed ${fixed}/10`, "lbl-b ctr", { size: 24 });
+  });
+  p.t(26, 88, "1 left open → Rev B", "lbl-s ctr-note", { size: 12 });
+
+  // 3. the sketch steps back and the pen redraws it as Rev A
+  p.fadeAfter = p.last;
+  p.weight = 1;
+  p.maskClass = "no-mask"; // no eraser: the pen traces Rev A over the faded sketch, like tracing paper
+  badgeFront(p, 300, 322, 2.75, { screen: "name", guides: false });
+  p.s(RR(392, 140, 120, 40, 4), "blue");
+  p.t(452, 166, "REV A", "mono-s", { anchor: "middle", size: 16 });
+}
+
 /** 4 · The turn: the badge is the cheap part; the lead list is what gets paid for. */
 export function drawTurn(p: Pen) {
   // the badge itself is the BadgeActor, hanging here small

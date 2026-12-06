@@ -18,16 +18,28 @@ export class Pen {
   els: ReactElement[] = [];
   /** Text lives on its own layer above the pencil filter, so it stays crisp. */
   txt: ReactElement[] = [];
+  /** How long the pen lingers on the next strokes (1 = by length). Small marks that matter get more. */
+  weight = 1;
+  /** Extra class for masks (e.g. hide a redraw's eraser until its moment comes). */
+  maskClass = "";
+  /** If set: once the pen has drawn this stroke, everything marked "fades" dims back. */
+  fadeAfter?: number;
+
+  /** Index of the last stroke drawn so far. */
+  get last() {
+    return this.n - 1;
+  }
 
   /** A stroke. */
-  s(d: string, kind: Kind = "ink", width?: number) {
+  s(d: string, kind: Kind = "ink", width?: number, extra = "") {
     this.els.push(
       <path
         key={this.key++}
         d={d}
-        className={`k-${kind}`}
+        className={`k-${kind}${extra ? " " + extra : ""}`}
         pathLength={1}
         data-seq={this.n++}
+        data-w={this.weight !== 1 ? this.weight : undefined}
         style={width ? { strokeWidth: width } : undefined}
       />,
     );
@@ -60,9 +72,15 @@ export class Pen {
     return this;
   }
 
+  /** Any other element (an image), always present. */
+  raw(el: ReactElement) {
+    this.els.push(el);
+    return this;
+  }
+
   /** Paper fill, always present: hides lines of parts that sit behind this one. */
   mask(d: string) {
-    this.els.push(<path key={this.key++} d={d} className="mask" />);
+    this.els.push(<path key={this.key++} d={d} className={this.maskClass ? `mask ${this.maskClass}` : "mask"} />);
     return this;
   }
 

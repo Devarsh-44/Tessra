@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { Hero } from "@/components/story/Hero";
+import { MarginNote } from "@/components/story/MarginNote";
 import { Mark } from "@/components/story/Mark";
 import { Stage } from "@/components/story/Stage";
 import { StoryClient } from "@/components/story/StoryClient";
@@ -45,9 +47,12 @@ export default function Home() {
           <Mark className="lockup-mark" />
           <span>Tessra</span>
         </a>
-        <a href={RCINTEL} className="header-link">
-          A concept by RCintel Design Studio
-        </a>
+        <nav className="header-nav" aria-label="Site">
+          <Link href="/case-study">Case study</Link>
+          <a href={RCINTEL} className="header-link">
+            A concept by RCintel Design Studio
+          </a>
+        </nav>
       </header>
 
 
@@ -124,10 +129,17 @@ export default function Home() {
                 stall fabricator estimates (2025–26). Card names are fictional.
               </p>
             </figure>
+            <MarginNote q="Where does ₹2–2.6 lakh come from?" href="/case-study#the-waste">
+              <p>
+                It is my arithmetic, labelled as an estimate: space at about ₹13,800 per m² (Mordor Intelligence, 2022)
+                plus stall design and build at ₹8,000–15,000 per m² (fabricator estimates, 2025–26), for 9 m². The
+                sources disagree, so it is a range, before travel, staff and print.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 3 · The sketch */}
-          <section className="beat" id="sketch" data-beat-key="sketch" aria-labelledby="h-sketch">
+          <section className="beat beat--long" id="sketch" data-beat-key="sketch" aria-labelledby="h-sketch">
             <Label n="3">The sketch</Label>
             <h2 id="h-sketch">It started as an engineer&rsquo;s sketch.</h2>
             <p>
@@ -135,9 +147,18 @@ export default function Home() {
               prototype should work, and what to verify before ordering parts.
             </p>
             <p>
-              It had the right idea, and the problems an engineer finds on a second look. The rest of this page is that
-              second look.
+              It had the right idea, and the problems an engineer finds on a second look. A design review found ten
+              of them. Nine could be fixed inside the badge without changing how it looks; one is left open for the
+              next revision.
             </p>
+            <MarginNote q="What were the ten issues?" href="/case-study#freeze-the-outside-fix-the-inside">
+              <p>
+                The NFC tag behind the battery, a coil drawn on the PCB, a 500 mAh battery, a metal-look case, a glossy
+                front, a QR too small to scan, gradient screens, a single lug, side buttons and USB-C without CC
+                resistors. Nine were fixed inside. The lug stays: a two-point mount would change the outside, so it
+                waits for Rev B.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 4 · The turn */}
@@ -173,6 +194,13 @@ export default function Home() {
               </p>
             </figure>
             <p className="pull">Sometimes the most valuable deliverable is what not to build.</p>
+            <MarginNote q="Who else is already in this market?" href="/case-study#research-before-pixels">
+              <p>
+                Smart badges priced for big enterprise events, battery-free e-paper badges with little software, and
+                free badge-scanning apps that make &ldquo;scan a QR&rdquo; a commodity. The gap: lead capture and
+                sponsor proof priced for Indian mid-size shows, sold through organisers.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 5 · Fix the inside */}
@@ -194,6 +222,13 @@ export default function Home() {
             <p className="note-line">
               Phones tap the <b>back</b>: the screen&rsquo;s metal frame would block NFC at the front.
             </p>
+            <MarginNote q="Why move the NFC tag to the back?" href="/case-study#freeze-the-outside-fix-the-inside">
+              <p>
+                Copper on the circuit board and the battery&rsquo;s foil detune an NFC tag. On the back cover, with a
+                ferrite sheet behind it, the tag reads cleanly, and phones tap the back, away from the screen&rsquo;s
+                metal frame. The outside of the badge does not change at all.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 6 · The screen */}
@@ -214,6 +249,13 @@ export default function Home() {
                 <b>Three buttons, on the front.</b> Previous, select, next. Side buttons get pressed against the chest.
               </li>
             </ul>
+            <MarginNote q="Why does the badge look like a terminal?" href="/case-study#designing-for-240-320-and-three-buttons">
+              <p>
+                The badge is a small programmable computer, so it looks like one: pixel-crisp type, a prompt, a
+                cursor. It is also honest about the panel: 16-bit colour bands on gradients, so screens are flat. A
+                cleaner theme exists for formal events.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 7 · The bond */}
@@ -239,6 +281,13 @@ export default function Home() {
               decides how event data is used; Tessra only processes it on their behalf, as India&rsquo;s DPDP Act 2023
               expects. Concept only: no personal data is collected on this site. Stamp shown is sample data.
             </p>
+            <MarginNote q="Who owns the data?" href="/case-study#consent-as-a-design-element">
+              <p>
+                The organiser. Under India&rsquo;s DPDP Act 2023 the organiser decides how event data is used, and
+                Tessra only processes it on their behalf. Each lead carries a consent stamp, so &ldquo;did they
+                agree?&rdquo; is answered on screen, not in a policy.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 8 · The system */}
@@ -269,6 +318,13 @@ export default function Home() {
                 </div>
               ))}
             </div>
+            <MarginNote q="Why one token file?" href="/case-study#one-system-three-surfaces">
+              <p>
+                When the badge, the dashboard and the website read the same colours, type and spacing from one file,
+                they cannot drift apart. It is how one studio replaces four vendors without the founder becoming the
+                integrator.
+              </p>
+            </MarginNote>
           </section>
 
           {/* 9 · The ask */}
@@ -283,6 +339,9 @@ export default function Home() {
               <a className="btn btn--primary" href={RCINTEL}>
                 Talk to RCintel about a product like this <span aria-hidden="true">→</span>
               </a>
+              <Link className="btn" href="/case-study">
+                Read the full case study <span aria-hidden="true">→</span>
+              </Link>
             </div>
             <p className="small">
               Tessra is a self-initiated product concept by RCintel Design Studio, exploring a programmable event badge

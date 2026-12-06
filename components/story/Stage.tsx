@@ -2,13 +2,13 @@
 // Server component (pure SVG); StageDriver brings it to life in the browser.
 
 import { Pen } from "./pen";
-import { drawAsk, drawBond, drawInside, drawScreen, drawSystem, drawTurn, drawWaste } from "./drawings";
+import { drawAsk, drawBond, drawInside, drawScreen, drawSketch, drawSystem, drawTurn, drawWaste } from "./drawings";
 import { StageDriver } from "./StageDriver";
 import { BadgeActor } from "./BadgeActor";
 
 const BEATS: [key: string, draw: ((p: Pen) => void) | null][] = [
   ["waste", drawWaste],
-  ["sketch", null],
+  ["sketch", drawSketch],
   ["turn", drawTurn],
   ["inside", drawInside],
   ["screen", drawScreen],
@@ -44,7 +44,7 @@ export function Stage() {
             const p = new Pen();
             draw(p);
             return (
-              <g key={key} data-board={key} className={i === 0 ? "board is-on" : "board"}>
+              <g key={key} data-board={key} data-fade-after={p.fadeAfter} className={i === 0 ? "board is-on" : "board"}>
                 <g filter="url(#pencil)">{p.els}</g>
                 <g>{p.txt}</g>
               </g>

@@ -10,6 +10,7 @@
 // and stack the layers back to front (painter's order). Turning, exploding and moving are only
 // numbers in that matrix, so it stays cheap and the drawings stay pencil, not 3D renders.
 
+import { whenNear } from "./whenNear";
 import { useEffect, useRef } from "react";
 import { badgeColor, color } from "@/lib/tokens";
 
@@ -184,6 +185,9 @@ export function BadgeActor() {
   useEffect(() => {
     const g = root.current;
     if (!g) return;
+    // set up only when the board is about to scroll into view
+    return whenNear(g.ownerSVGElement ?? g, () => {
+    g.classList.add("ready");
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const svg = g.ownerSVGElement!;
     const frame = svg.parentElement!;
@@ -206,7 +210,8 @@ export function BadgeActor() {
       const focus = fr.bottom < vh * 0.6 ? fr.bottom + (vh - fr.bottom) * 0.45 : vh * 0.5;
       const centres = sections.map((s) => {
         const r = s.getBoundingClientRect();
-        return r.top + Math.min(r.height, vh) / 2;
+        // a long beat holds its pose until its last screenful
+        return r.top + Math.max(Math.min(r.height, vh) / 2, r.height - vh / 2);
       });
       let i = 0;
       while (i < centres.length - 1 && centres[i + 1] <= focus) i++;
@@ -318,6 +323,7 @@ export function BadgeActor() {
       window.removeEventListener("resize", kick);
       cancelAnimationFrame(raf);
     };
+    });
   }, []);
 
   return (

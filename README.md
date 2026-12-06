@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://tessra-badge.vercel.app"><b>See the live story →</b></a>
+  <a href="https://tessra-badge.vercel.app"><b>See the live story →</b></a> &nbsp;·&nbsp;
+  <a href="https://tessra-badge.vercel.app/case-study"><b>Read the case study →</b></a>
 </p>
 
 ---
@@ -66,7 +67,14 @@ colour badge became an optional premium.
 </p>
 
 It started as an engineer's concept sketch. A design review found **ten issues**, and **nine were fixed
-inside the badge without changing how it looks**: *freeze the outside, fix the inside.*
+inside the badge without changing how it looks**: *freeze the outside, fix the inside.* On the site, the
+review happens as you scroll: a blue pencil circles each issue on the sketch, ticks off the fixes, then
+redraws the badge as Rev A on top.
+
+<p align="center">
+  <img src="docs/readme/board-review.png" width="48%" alt="The design review on concept sketch v0: ten issues circled in blue pencil, a numbered list ticking them off, the counter at fixed 5 of 10.">
+  <img src="docs/readme/board-reva.png" width="48%" alt="Fixed 9 of 10, one left open for Rev B; the badge redrawn as Rev A over the faded sketch.">
+</p>
 
 | In the sketch | The problem | Rev A |
 |---|---|---|
@@ -150,6 +158,7 @@ finished drawings, still.
 | [`components/story/`](components/story) | The scroll story: the hero, the travelling badge ([`BadgeActor.tsx`](components/story/BadgeActor.tsx)), the pencil pen ([`pen.tsx`](components/story/pen.tsx)) and every drawing |
 | [`components/badge/screens.ts`](components/badge/screens.ts) | The badge screen renderer: 240 × 320, RGB565-safe, written the way firmware draws |
 | [`lib/tokens.ts`](lib/tokens.ts) | The single source of colour, type and spacing |
+| [`content/case-study.mdx`](content/case-study.mdx) | The full case study, in MDX, ready to move into the RCintel site |
 | [`docs/brand/`](docs/brand) | Brand research, strategy, identity, five logo rounds, messaging |
 | [`docs/research-findings.md`](docs/research-findings.md) | Market research with sources and dates |
 | [`docs/hardware.md`](docs/hardware.md) | The concept hardware spec and the corrected layer order |
