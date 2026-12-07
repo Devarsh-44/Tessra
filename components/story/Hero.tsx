@@ -110,7 +110,8 @@ export function Hero() {
               d={`M${x - r} ${y} A${r} ${r} 0 1 0 ${x + r} ${y} A${r} ${r} 0 1 0 ${x - r} ${y} M${x - r - 12} ${y} H${x + r + 12} M${x} ${y - r - 12} V${y + r + 12}`}
               at={0.22 + i * 0.06}
               dur={0.5}
-              cls="h-cons"
+              // phones hide the screw, QR scrap and battery (no room): hide their circles too
+              cls={i === 0 || i === 2 || i === 5 ? "h-cons m-hide" : "h-cons"}
             />
           ))}
         </g>
@@ -153,7 +154,7 @@ export function Hero() {
         {/* the badge's own parts, sketched around it: a workbench */}
         <g className="h-parts" filter="url(#pencil-hero)">
           {/* M2 screw */}
-          <g className="part" style={{ "--z": 1.4 } as React.CSSProperties}>
+          <g className="part m-hide" style={{ "--z": 1.4 } as React.CSSProperties}>
             <S d="M74 108 A16 16 0 1 0 106 108 A16 16 0 1 0 74 108" at={1.6} />
             <S d="M80 102 L100 114" at={1.75} dur={0.25} />
             <S d="M90 124 V170 M84 132 H96 M84 142 H96 M84 152 H96 M84 162 H96" at={1.85} dur={0.5} cls="h-fine" />
@@ -187,7 +188,7 @@ export function Hero() {
             </Note>
           </g>
           {/* LiPo battery */}
-          <g className="part" style={{ "--z": 0.9 } as React.CSSProperties}>
+          <g className="part m-hide" style={{ "--z": 0.9 } as React.CSSProperties}>
             <S d="M24 300 H110 Q118 300 118 308 V352 Q118 360 110 360 H24 Q16 360 16 352 V308 Q16 300 24 300 Z" at={1.9} />
             <S d="M32 330 H48 M40 322 V338 M86 330 H102 M54 300 V282 Q54 272 64 270 M76 300 V286 Q76 276 88 274" at={2.1} dur={0.5} cls="h-fine" />
             <Note x={67} y={388} at={2.5} anchor="middle">

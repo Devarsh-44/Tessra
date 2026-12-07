@@ -15,6 +15,8 @@ import "./story.css";
 // Every word is HTML. Figures and their labels: docs/research-findings.md §2 and §8.
 
 const RCINTEL = "https://rcintel.vercel.app";
+// the "talk to us" buttons go straight to the studio's project-start page
+const RCINTEL_START = `${RCINTEL}/start`;
 
 const LAYERS = [
   ["Front bezel", "plastic, matte: no glare on the QR"],
@@ -79,7 +81,7 @@ export default function Home() {
               recognise each other later. Tessra is that token, rebuilt for the trade-show floor.
             </p>
             <div className="ctas">
-              <a className="btn btn--primary" href={RCINTEL}>
+              <a className="btn btn--primary" href={RCINTEL_START}>
                 Talk to RCintel about a product like this <span aria-hidden="true">→</span>
               </a>
               <a className="btn" href="#inside">
@@ -341,7 +343,7 @@ export default function Home() {
               they&rsquo;re worth building first.
             </p>
             <div className="ctas">
-              <a className="btn btn--primary" href={RCINTEL}>
+              <a className="btn btn--primary" href={RCINTEL_START}>
                 Talk to RCintel about a product like this <span aria-hidden="true">→</span>
               </a>
               <Link className="btn" href="/case-study" transitionTypes={["nav-forward"]}>

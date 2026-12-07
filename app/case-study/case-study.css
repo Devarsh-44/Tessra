@@ -12,7 +12,7 @@
   margin: var(--space-4) 0 var(--space-4);
 }
 .cs-meta {
-  font: 400 0.8rem/1.4 var(--font-mono), monospace;
+  font: 400 0.875rem/1.4 var(--font-mono), monospace;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--color-pencil);
@@ -92,6 +92,11 @@
   margin-top: var(--space-7);
   font-family: var(--font-note), cursive;
   font-size: 1.15rem;
+}
+.cs-back a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* a comfortable tap target */
 }
 
 /* the TL;DR card at the top: the whole case study in 30 seconds */

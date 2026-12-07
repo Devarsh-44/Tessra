@@ -61,12 +61,16 @@ body {
   font-weight: 500;
   font-size: 1.25rem;
   text-decoration: none;
+  min-height: 44px; /* a comfortable tap target */
 }
 .lockup-mark {
   width: 32px;
   height: 32px;
 }
 .header-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--color-pencil);
 }
 
@@ -226,7 +230,7 @@ h2 {
 }
 code {
   font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.8em;
+  font-size: 0.875em;
   color: var(--color-pencil);
 }
 
@@ -253,7 +257,7 @@ code {
 
 .tag {
   display: inline-block;
-  font: 500 0.7rem/1 var(--font-mono), monospace;
+  font: 500 0.8125rem/1 var(--font-mono), monospace;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   padding: 4px 6px;
@@ -264,7 +268,7 @@ code {
   vertical-align: 1px;
 }
 .source {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: var(--color-pencil);
   margin-top: var(--space-4);
   line-height: 1.5;
@@ -379,7 +383,7 @@ code {
   border: 1.5px solid var(--color-success);
   border-radius: 3px;
   color: var(--color-success);
-  font: 500 0.78rem/1.3 var(--font-mono), monospace;
+  font: 500 0.875rem/1.3 var(--font-mono), monospace;
   text-transform: uppercase;
   transform: rotate(-1.5deg);
 }
@@ -433,7 +437,7 @@ code {
   align-content: start;
   gap: 2px;
   background: var(--color-paper-light);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--color-pencil);
   transform: rotate(calc((var(--i) - 2.5) * 2deg));
   transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -535,7 +539,7 @@ html:not([data-js]) .bar {
     padding-inline: 20px;
   }
   .header-link {
-    font-size: 0.8rem;
+    font-size: 0.875rem;
     text-align: right;
     max-width: 12rem;
   }
@@ -558,7 +562,7 @@ html:not([data-js]) .bar {
     padding: 10px 0 8px;
   }
   .viewer figcaption {
-    font-size: 0.8rem;
+    font-size: 0.875rem;
   }
   .beat {
     min-height: 0;
@@ -707,11 +711,18 @@ html:not([data-js]) .bar {
     margin: 0 -20px;
     overflow: hidden;
   }
-  /* phones: show the middle of the sheet bigger, so TESSRA fills the width */
+  /* phones: zoom in a little on the sheet, but keep the whole word and the three parts that stay
+     (button, NFC tag, chip) inside the screen. The sheet is 1200 wide: the badge-T starts at 140
+     and the chip ends at 1124, so 112% wide and shifted 8% left shows 86 → 1157. */
   .hero-art {
-    width: 130%; /* the word (badge-T to A) spans ~14–83% of the sheet: fill the screen with it */
+    width: 112%;
     max-height: none;
-    margin-left: -13%;
+    margin-left: -8%;
+  }
+  /* labels are drawn in sheet units, so they shrink with the sheet: draw them bigger here */
+  .hero-art .h-note {
+    font-size: 24px;
+    transform: translateY(5px);
   }
   .hero-copy {
     grid-template-columns: 1fr;
@@ -782,6 +793,7 @@ html:not([data-js]) .bar {
   gap: 8px;
   font: 400 1.15rem/1.3 var(--font-note), cursive;
   color: var(--color-board);
+  min-height: 44px; /* a comfortable tap target */
   padding: 4px 0;
   border-bottom: 1.5px dashed var(--color-board);
 }
@@ -811,8 +823,10 @@ html:not([data-js]) .bar {
   animation: mnote-in 0.3s ease;
 }
 .mnote-more {
-  display: inline-block;
-  margin-top: var(--space-3);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: var(--space-1);
   font: 400 1.05rem/1.2 var(--font-note), cursive;
   color: var(--color-board);
 }
@@ -834,6 +848,11 @@ html:not([data-js]) .bar {
   gap: var(--space-5);
 }
 .header-nav a:first-child:not(.header-link) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 6px;
+  margin-right: -6px;
   font: 400 1.1rem/1 var(--font-note), cursive;
   color: var(--color-board);
 }

@@ -10,6 +10,16 @@ import "./case-study.css";
 export const metadata: Metadata = {
   title: "Tessra case study — RCintel Design Studio (concept)",
   description: meta.subtitle,
+  alternates: { canonical: "/case-study" },
+  openGraph: {
+    type: "article",
+    siteName: "Tessra",
+    url: "/case-study",
+    title: meta.title,
+    description: meta.subtitle,
+    // a page's own openGraph replaces the site-wide one, picture included: name it again
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "The Tessra badge hanging on its lanyard as the T of TESSRA, drawn in pencil." }],
+  },
 };
 
 // The full case study. The words live in content/case-study.mdx so the same file can move into
